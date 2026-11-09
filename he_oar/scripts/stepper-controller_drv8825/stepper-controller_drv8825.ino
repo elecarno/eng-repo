@@ -47,7 +47,8 @@ void setup() {
   stepper2.setAcceleration(1000.0);
 
   Serial.println("Gearbox Stepper Tester Ready (Motors idling by default).");
-  Serial.println("Send move command: <motor> <angle_deg> <time_ms> (e.g., 2 90 3000)");
+  Serial.println("Send single move: <motor> <angle_deg> <time_ms> (e.g., 2 90 3000)");
+  Serial.println("Send dual move:   <motor> <angle> <time>; <motor> <angle> <time> (e.g., 1 90 2000; 2 180 3000)");
   Serial.println("Send stop command: stop <motor> (e.g., stop 1, or stop 0 for all)");
 }
 
@@ -74,68 +75,33 @@ void loop() {
   }
 }
 
-// Function to parse serial input and trigger motor movement or stopping
-void parseCommand(String command) {
-  // Check if it's a stop command
-  if (command.startsWith("stop") || command.startsWith("STOP")) {
-    int spaceIndex = command.indexOf(' ');
-    if (spaceIndex == -1) {
-      // Just "stop" entered -> stop both motors
-      stepper1.stop();
-      stepper2.stop();
-      // Put them back to sleep when stopped manually
-      digitalWrite(M1_EN_PIN, HIGH);
-      digitalWrite(M2_EN_PIN, HIGH);
-      motorsActive = false;
-      Serial.println("Stopping all motors and setting to idle.");
-      return;
-    }
-    
-    int motorId = command.substring(spaceIndex + 1).toInt();
-    if (motorId == 1) {
-      stepper1.stop();
-      digitalWrite(M1_EN_PIN, HIGH);
-      Serial.println("Stopping Motor 1 and setting to idle.");
-    } else if (motorId == 2) {
-      stepper2.stop();
-      digitalWrite(M2_EN_PIN, HIGH);
-      Serial.println("Stopping Motor 2 and setting to idle.");
-    } else if (motorId == 0) {
-      stepper1.stop();
-      stepper2.stop();
-      digitalWrite(M1_EN_PIN, HIGH);
-      digitalWrite(M2_EN_PIN, HIGH);
-      motorsActive = false;
-      Serial.println("Stopping all motors and setting to idle.");
-    } else {
-      Serial.println("Error: Invalid motor ID for stop command.");
-    }
-    return;
-  }
-
-  // Otherwise, parse standard move command: <motor> <angle> <time_ms>
-  int firstSpace = command.indexOf(' ');
-  int secondSpace = command.indexOf(' ', firstSpace + 1);
+// Helper function to parse an individual "<motor> <angle> <time_ms>" command string
+bool parseMoveString(String cmdStr, int &motorId, float &angle, unsigned long &timeMs) {
+  cmdStr.trim();
+  int firstSpace = cmdStr.indexOf(' ');
+  int secondSpace = cmdStr.indexOf(' ', firstSpace + 1);
 
   if (firstSpace == -1 || secondSpace == -1) {
-    Serial.println("Error: Invalid format. Use <motor> <angle> <time_ms> or 'stop <motor>'");
-    return;
+    return false;
   }
 
-  int motorId = command.substring(0, firstSpace).toInt();
-  float angle = command.substring(firstSpace + 1, secondSpace).toFloat();
-  unsigned long timeMs = command.substring(secondSpace + 1).toInt();
+  motorId = cmdStr.substring(0, firstSpace).toInt();
+  angle = cmdStr.substring(firstSpace + 1, secondSpace).toFloat();
+  timeMs = cmdStr.substring(secondSpace + 1).toInt();
 
-  if (timeMs == 0) {
-    Serial.println("Error: Time cannot be zero.");
-    return;
+  if (timeMs == 0 || (motorId != 1 && motorId != 2)) {
+    return false;
   }
+  return true;
+}
 
+// Helper function to execute a move for a specific motor
+void executeMove(int motorId, float angle, unsigned long timeMs) {
   long targetSteps = 0;
   float timeSec = timeMs / 1000.0;
   float requiredSpeed = 0;
 
-  // Wake up both drivers before issuing a movement command (Active LOW)
+  // Wake up drivers (Active LOW)
   digitalWrite(M1_EN_PIN, LOW);
   digitalWrite(M2_EN_PIN, LOW);
   motorsActive = true;
@@ -167,9 +133,89 @@ void parseCommand(String command) {
     
     Serial.print("Motor 2 -> Output Angle: "); Serial.print(angle);
     Serial.print(" deg, Time: "); Serial.print(timeMs); Serial.println(" ms");
-  } 
-  else {
-    Serial.println("Error: Invalid motor ID. Use 1 or 2.");
-    motorsActive = false; // Reset if invalid ID
   }
+}
+
+// Function to parse serial input and trigger motor movement, dual moves, or stopping
+void parseCommand(String command) {
+  // Check if it's a stop command
+  if (command.startsWith("stop") || command.startsWith("STOP")) {
+    int spaceIndex = command.indexOf(' ');
+    if (spaceIndex == -1) {
+      stepper1.stop();
+      stepper2.stop();
+      digitalWrite(M1_EN_PIN, HIGH);
+      digitalWrite(M2_EN_PIN, HIGH);
+      motorsActive = false;
+      Serial.println("Stopping all motors and setting to idle.");
+      return;
+    }
+    
+    int motorId = command.substring(spaceIndex + 1).toInt();
+    if (motorId == 1) {
+      stepper1.stop();
+      digitalWrite(M1_EN_PIN, HIGH);
+      Serial.println("Stopping Motor 1 and setting to idle.");
+    } else if (motorId == 2) {
+      stepper2.stop();
+      digitalWrite(M2_EN_PIN, HIGH);
+      Serial.println("Stopping Motor 2 and setting to idle.");
+    } else if (motorId == 0) {
+      stepper1.stop();
+      stepper2.stop();
+      digitalWrite(M1_EN_PIN, HIGH);
+      digitalWrite(M2_EN_PIN, HIGH);
+      motorsActive = false;
+      Serial.println("Stopping all motors and setting to idle.");
+    } else {
+      Serial.println("Error: Invalid motor ID for stop command.");
+    }
+    return;
+  }
+
+  // Check if it's a dual command containing a semicolon
+  int semiIndex = command.indexOf(';');
+  if (semiIndex != -1) {
+    String part1 = command.substring(0, semiIndex);
+    String part2 = command.substring(semiIndex + 1);
+    
+    int m1_id, m2_id;
+    float m1_angle, m2_angle;
+    unsigned long m1_time, m2_time;
+
+    if (!parseMoveString(part1, m1_id, m1_angle, m1_time)) {
+      Serial.println("Error: Invalid format in first part of dual command.");
+      return;
+    }
+
+    if (!parseMoveString(part2, m2_id, m2_angle, m2_time)) {
+      Serial.println("Error: Invalid format in second part of dual command.");
+      return;
+    }
+
+    // Check if the same motor is commanded twice
+    if (m1_id == m2_id) {
+      Serial.print("Error: Cannot command the same motor (Motor ");
+      Serial.print(m1_id);
+      Serial.println(") twice in a dual command.");
+      return;
+    }
+
+    // Execute both valid commands
+    executeMove(m1_id, m1_angle, m1_time);
+    executeMove(m2_id, m2_angle, m2_time);
+    return;
+  }
+
+  // Otherwise, parse standard single move command: <motor> <angle> <time_ms>
+  int motorId;
+  float angle;
+  unsigned long timeMs;
+
+  if (!parseMoveString(command, motorId, angle, timeMs)) {
+    Serial.println("Error: Invalid format. Use <motor> <angle> <time_ms>, 'cmd1; cmd2', or 'stop <motor>'");
+    return;
+  }
+
+  executeMove(motorId, angle, timeMs);
 }
