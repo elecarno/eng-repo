@@ -3,7 +3,7 @@ import keyboard
 import serial
 
 # Configure your serial port (change 'COM3' to your Arduino's port, e.g., '/dev/ttyUSB0' on Linux)
-PORT = "COM5"
+PORT = "COM9"
 BAUD = 115200
 
 print(f"Connecting to Arduino on {PORT}...")

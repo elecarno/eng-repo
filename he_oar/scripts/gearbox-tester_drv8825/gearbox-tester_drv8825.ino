@@ -5,7 +5,7 @@ const int STEPS_PER_REV = 200;          // Standard 1.8-degree stepper
 const int MICROSTEPS = 16;              // Change to match DIP switch setting (1, 2, 4, 8, 16, 32)
 
 // --- Independent Gear Ratios & Correction Factors per Motor ---
-const float GEAR_REDUCTION_RATIO_1 = 35.0; // Gearbox ratio for Motor 1
+const float GEAR_REDUCTION_RATIO_1 = 30.0; // Gearbox ratio for Motor 1
 const float CORRECTION_FACTOR_1    = 0.5;  // Fine-tune multiplier for Motor 1
 
 const float GEAR_REDUCTION_RATIO_2 = 30.0; // Gearbox ratio for Motor 2
@@ -37,10 +37,11 @@ struct TestStep {
 
 // Define your looping test profile here:
 TestStep testSequence[] = {
-  {1, -90.0, 5000, 1000},   // Motor 1: -90 deg in 5.0s, pause 1.0s
-  {1,  90.0, 5000, 1000},   // Motor 1: +90 deg in 5.0s, pause 1.0s
-  {2,  90.0, 5000, 1000},    // Motor 2: +90 deg in 5.0s, pause 0.1s
-  {2, -90.0, 5000, 1000}    // Motor 2: -90 deg in 5.0s, pause 1.0s
+  {1,  70,  3000, 500},   
+  {1, -140, 6000, 500},
+  {1,  70,  3000, 500}, 
+  // {2, -180, 6000, 500},
+  // {2,  180, 6000, 500}
 };
 const int SEQUENCE_LENGTH = sizeof(testSequence) / sizeof(testSequence[0]);
 
