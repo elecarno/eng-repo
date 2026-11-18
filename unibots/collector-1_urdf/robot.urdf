@@ -1,0 +1,173 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<!-- Onshape https://cad.onshape.com/documents/bd815808ee74d6c6d0c89540/w/f462b0c8b80f68fb57454ec1/e/8fee8f2a6ef0693b105f4998 -->
+<robot name="collector-1">
+  <!-- Link col_1_body -->
+  <link name="col_1_body">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1e-09"/>
+      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
+    </inertial>
+    <!-- Part body_side -->
+    <visual>
+      <origin xyz="-0.052 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/body_side.stl"/>
+      </geometry>
+      <material name="body_side_material">
+        <color rgba="0.647059 0.647059 0.647059 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.052 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/body_side.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part body_back -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/body_back.stl"/>
+      </geometry>
+      <material name="body_back_material">
+        <color rgba="0.647059 0.647059 0.647059 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/body_back.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part body_front -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/body_front.stl"/>
+      </geometry>
+      <material name="body_front_material">
+        <color rgba="0.647059 0.647059 0.647059 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/body_front.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part body_side_2 -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/body_side.stl"/>
+      </geometry>
+      <material name="body_side_2_material">
+        <color rgba="0.647059 0.647059 0.647059 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/body_side.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link col_1_wheel -->
+  <link name="col_1_wheel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1e-09"/>
+      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
+    </inertial>
+    <!-- Part wheel_wing -->
+    <visual>
+      <origin xyz="-0 0 -0.02" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/wheel_wing.stl"/>
+      </geometry>
+      <material name="wheel_wing_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.02" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/wheel_wing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part wheel_wing_2 -->
+    <visual>
+      <origin xyz="-0 0 -0.02" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/wheel_wing.stl"/>
+      </geometry>
+      <material name="wheel_wing_2_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.02" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/wheel_wing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part wheel_shaft -->
+    <visual>
+      <origin xyz="-0 0 -0.02" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/wheel_shaft.stl"/>
+      </geometry>
+      <material name="wheel_shaft_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.02" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/wheel_shaft.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part wheel_wing_3 -->
+    <visual>
+      <origin xyz="-0 0 -0.02" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/wheel_wing.stl"/>
+      </geometry>
+      <material name="wheel_wing_3_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.02" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/wheel_wing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part wheel_wing_4 -->
+    <visual>
+      <origin xyz="-0 0 -0.02" rpy="0 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/wheel_wing.stl"/>
+      </geometry>
+      <material name="wheel_wing_4_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.02" rpy="0 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/wheel_wing.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from col_1_body to col_1_wheel -->
+  <joint name="wheel-1" type="revolute">
+    <origin xyz="0.02 -0 0.034" rpy="1.5708 -0 1.5708"/>
+    <parent link="col_1_body"/>
+    <child link="col_1_wheel"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-6.28319" upper="6.28319"/>
+  </joint>
+</robot>

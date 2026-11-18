@@ -1,0 +1,87 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<!-- Onshape https://cad.onshape.com/documents/bd815808ee74d6c6d0c89540/w/f462b0c8b80f68fb57454ec1/e/bfa4f0c5b9250e9779aa5ab6 -->
+<mujoco model="collector-2">
+  <compiler angle="radian" meshdir="assets" autolimits="true"/>
+  <default>
+    <default class="collector-2">
+      <joint frictionloss="0.1" armature="0.005"/>
+      <position kp="50" dampratio="1"/>
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2"/>
+      </default>
+      <default class="collision">
+        <geom group="3"/>
+      </default>
+    </default>
+  </default>
+  <worldbody>
+    <!-- Link col_2_body -->
+    <body name="col_2_body" pos="0 0 0" quat="1 0 0 0" childclass="collector-2">
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part body_back -->
+      <geom type="mesh" class="visual" pos="0.024 -0 0" quat="1 0 0 0" mesh="body_back" material="body_back_material"/>
+      <geom type="mesh" class="collision" pos="0.024 -0 0" quat="1 0 0 0" mesh="body_back" material="body_back_material"/>
+      <!-- Part body_wedge -->
+      <geom type="mesh" class="visual" pos="0.024 0 0" quat="1 -0 -0 -0" mesh="body_wedge" material="body_wedge_material"/>
+      <geom type="mesh" class="collision" pos="0.024 0 0" quat="1 -0 -0 -0" mesh="body_wedge" material="body_wedge_material"/>
+      <!-- Part body_wedge_2 -->
+      <geom type="mesh" class="visual" pos="0.024 0.057 0.057" quat="1 0 -0 0" mesh="body_wedge" material="body_wedge_material"/>
+      <geom type="mesh" class="collision" pos="0.024 0.057 0.057" quat="1 0 -0 0" mesh="body_wedge" material="body_wedge_material"/>
+      <!-- Part body_side -->
+      <geom type="mesh" class="visual" pos="-0.028 0 0" quat="1 0 0 0" mesh="body_side" material="body_side_material"/>
+      <geom type="mesh" class="collision" pos="-0.028 0 0" quat="1 0 0 0" mesh="body_side" material="body_side_material"/>
+      <!-- Part body_side_2 -->
+      <geom type="mesh" class="visual" pos="0.024 0 0" quat="1 0 0 0" mesh="body_side" material="body_side_material"/>
+      <geom type="mesh" class="collision" pos="0.024 0 0" quat="1 0 0 0" mesh="body_side" material="body_side_material"/>
+      <!-- Part body_plate_1 -->
+      <geom type="mesh" class="visual" pos="0.024 0 0" quat="1 0 0 0" mesh="body_plate_1" material="body_plate_1_material"/>
+      <geom type="mesh" class="collision" pos="0.024 0 0" quat="1 0 0 0" mesh="body_plate_1" material="body_plate_1_material"/>
+      <!-- Link wheel -->
+      <body name="wheel" pos="0.02 0 0.057" quat="0.5 0.5 0.5 0.5">
+        <!-- Joint from col_2_body to wheel -->
+        <joint axis="0 0 1" name="wheel-1" type="hinge" range="-6.283185307179586 6.283185307179586"/>
+        <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+        <!-- Part wheel -->
+        <geom type="mesh" class="visual" pos="-0 0 -0.02" quat="0.5 -0.5 -0.5 -0.5" mesh="wheel" material="wheel_material"/>
+        <geom type="mesh" class="collision" pos="-0 0 -0.02" quat="0.5 -0.5 -0.5 -0.5" mesh="wheel" material="wheel_material"/>
+      </body>
+      <!-- Link wheel_2 -->
+      <body name="wheel_2" pos="0.02 0.057 0.114" quat="0.5 0.5 0.5 0.5">
+        <!-- Joint from col_2_body to wheel_2 -->
+        <joint axis="0 0 1" name="wheel-2" type="hinge" range="-6.283185307179586 6.283185307179586"/>
+        <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+        <!-- Part wheel_2 -->
+        <geom type="mesh" class="visual" pos="0 0 -0.02" quat="0.5 -0.5 -0.5 -0.5" mesh="wheel" material="wheel_material"/>
+        <geom type="mesh" class="collision" pos="0 0 -0.02" quat="0.5 -0.5 -0.5 -0.5" mesh="wheel" material="wheel_material"/>
+      </body>
+    </body>
+    <!-- Link compound_30mm -->
+    <body name="compound_30mm" pos="0 0 0" quat="1 0 0 0" childclass="collector-2">
+      <freejoint name="compound_30mm_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm -->
+      <geom type="mesh" class="visual" pos="0 -0.038 0" quat="1 0 0 0" mesh="compound_30mm" material="compound_30mm_material"/>
+      <geom type="mesh" class="collision" pos="0 -0.038 0" quat="1 0 0 0" mesh="compound_30mm" material="compound_30mm_material"/>
+    </body>
+  </worldbody>
+  <asset>
+    <mesh file="wheel.stl"/>
+    <mesh file="body_plate_1.stl"/>
+    <mesh file="body_wedge.stl"/>
+    <mesh file="body_side.stl"/>
+    <mesh file="body_back.stl"/>
+    <mesh file="compound_30mm.stl"/>
+    <material name="body_back_material" rgba="0.647059 0.647059 0.647059 1"/>
+    <material name="body_wedge_material" rgba="0.647059 0.647059 0.647059 1"/>
+    <material name="body_side_material" rgba="0.647059 0.647059 0.647059 1"/>
+    <material name="body_plate_1_material" rgba="0.647059 0.647059 0.647059 1"/>
+    <material name="wheel_material" rgba="0.615686 0.811765 0.929412 1"/>
+    <material name="compound_30mm_material" rgba="0.866667 0.321569 0.156863 1"/>
+  </asset>
+  <actuator>
+    <position class="collector-2" name="wheel-1" joint="wheel-1" inheritrange="1"/>
+    <position class="collector-2" name="wheel-2" joint="wheel-2" inheritrange="1"/>
+  </actuator>
+  <equality/>
+</mujoco>
