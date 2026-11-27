@@ -1,0 +1,54 @@
+{
+  "url": "https://cad.onshape.com/documents/bd815808ee74d6c6d0c89540/w/f462b0c8b80f68fb57454ec1/e/1b5d580eadd15049d3821498",
+  "output_format": "mujoco",
+  "joint_properties": {
+    "wheel_right_roller": {
+      "actuated": false
+    },
+    "wheel_right_roller*": {
+      "actuated": false
+    },
+    "wheel_left_roller": {
+      "actuated": false
+    },
+    "wheel_left_roller*": {
+      "actuated": false
+    },
+    "wheel-fr": {
+      "type": "velocity",
+      "actuated": true,
+      "kv": 8,
+      "forcerange": 3.0
+    },
+    "wheel-fl": {
+      "type": "velocity",
+      "actuated": true,
+      "kv": 8,
+      "forcerange": 3.0
+    },
+    "wheel-br": {
+      "type": "velocity",
+      "actuated": true,
+      "kv": 8,
+      "forcerange": 3.0
+    },
+    "wheel-bl": {
+      "type": "velocity",
+      "actuated": true,
+      "kv": 8,
+      "forcerange": 3.0
+    }
+  },
+  "geom_properties": {
+    "wheel_*_roller*": {
+      "collision": {
+        "friction": "0.6 0.005 0.0001"
+      }
+    },
+    "wheel_*_body*": {
+      "collision": {
+        "friction": "0.6 0.005 0.0001"
+      }
+    }
+  }
+}

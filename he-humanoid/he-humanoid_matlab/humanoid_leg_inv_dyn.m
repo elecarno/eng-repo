@@ -10,14 +10,14 @@ T_s = eye(4);
 % Robot Configuration [rad]
 thetaH = deg2rad(0);
 theta1 = deg2rad(0);
-theta2 = deg2rad(0);
+theta2 = deg2rad(90);
 theta3 = deg2rad(0);
 theta4 = deg2rad(0);
 theta5 = deg2rad(0);
 theta6 = deg2rad(0);
 
 % Applied Wrench at End-Effector Tip
-Ftip = [0; 0; 0; 0; -245.25; 0];
+Ftip = [0; 0; 0; 0; 0; 0];
 
 % Joint Velocities [rad/s]
 dthetaH = deg2rad(0);
@@ -168,7 +168,7 @@ m3 = 0.75;
 r3 = 0.050;
 h3 = L3/2;
 
-m4 = 0.75;
+m4 = 1.25;
 r4 = 0.050;
 h4 = L5;
 
@@ -227,13 +227,13 @@ function G = SpatialInertia(m, r, h, axis)
          zeros(3, 3),  m * eye(3)];
 end
 
-G_H       = SpatialInertia(mH, rH, hH, 'z');     % Link H
-G_1       = SpatialInertia(m1, r1, h1, 'z');       % Link 1
-G_2       = SpatialInertia(m2, r2, h2, 'z');       % Link 2
-G_3       = SpatialInertia(m3, r3, h3, 'z');       % Link 3
-G_4       = SpatialInertia(m4, r4, h4, 'z');       % Link 4
-G_virtual = SpatialInertia(1e-4, 0.01, 0.001, 'z');% Virtual Link (between S5 & S6)
-G_6       = SpatialInertia(m5, r5, h5, 'z'); % Link 6 (to foot)
+G_H       = SpatialInertia(mH, rH, hH, 'z')     % Link H
+G_1       = SpatialInertia(m1, r1, h1, 'z')       % Link 1
+G_2       = SpatialInertia(m2, r2, h2, 'z')       % Link 2
+G_3       = SpatialInertia(m3, r3, h3, 'z')       % Link 3
+G_4       = SpatialInertia(m4, r4, h4, 'z')       % Link 4
+G_virtual = SpatialInertia(1e-4, 0.01, 0.001, 'z')% Virtual Link (between S5 & S6)
+G_6       = SpatialInertia(m5, r5, h5, 'z') % Link 6 (to foot)
 
 Glist = cat(3, G_H, G_1, G_2, G_3, G_4, G_virtual, G_6);
 

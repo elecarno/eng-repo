@@ -1,0 +1,2 @@
+WARNING Fri Nov 27 19:52:35 2026: Pre-allocated visual geom buffer is full. Increase maxgeom above 100000.
+
