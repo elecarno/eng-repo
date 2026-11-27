@@ -93,11 +93,13 @@ def apply_fake_omni_2d(
     vx_fwd: float,
     vy_left: float,
     wz: float,
+    pivot_xy: tuple[float, float] | None = None,
 ) -> None:
     """Apply body-frame forward (-Y) and left (+X) linear velocities plus yaw rate."""
     qvel_adr = model.jnt_dofadr[freejoint_id]
     qpos_adr = model.jnt_qposadr[freejoint_id]
 
+    x, y = float(data.qpos[qpos_adr + 0]), float(data.qpos[qpos_adr + 1])
     quat = data.qpos[qpos_adr + 3 : qpos_adr + 7]
     yaw = quat_to_yaw(quat)
     c, s = math.cos(yaw), math.sin(yaw)
@@ -110,9 +112,16 @@ def apply_fake_omni_2d(
     vx_world = c * dx_body - s * dy_body
     vy_world = s * dx_body + c * dy_body
 
-    # Freejoint qvel layout: [vx, vy, vz, wx, wy, wz]
+    # Optional: orbit around a specific world (px, py) pivot if provided
+    if pivot_xy is not None:
+        px, py = pivot_xy
+        vx_world += -wz * (y - py)
+        vy_world += wz * (x - px)
+
     data.qvel[qvel_adr + 0] = vx_world
     data.qvel[qvel_adr + 1] = vy_world
+    data.qvel[qvel_adr + 3] = 0.0
+    data.qvel[qvel_adr + 4] = 0.0
     data.qvel[qvel_adr + 5] = wz
 
 
@@ -125,7 +134,6 @@ def disable_mesh_collisions(model: mujoco.MjModel, mesh_name: str) -> int:
     updated = 0
     for geom_id in range(model.ngeom):
         if model.geom_type[geom_id] == mujoco.mjtGeom.mjGEOM_MESH and model.geom_dataid[geom_id] == mesh_id:
-            # Skip visual geoms if you only want to touch collision geoms (group 3 in robot.xml)
             if model.geom_contype[geom_id] != 0 or model.geom_conaffinity[geom_id] != 0:
                 model.geom_contype[geom_id] = 0
                 model.geom_conaffinity[geom_id] = 0
