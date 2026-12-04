@@ -1,6 +1,7 @@
 # --- IMPORTS --------------------------------------------------------------------------------------
 import time
 import math
+import numpy as np
 import mujoco
 import mujoco.viewer
 
@@ -44,7 +45,7 @@ def key_callback(keycode):
     elif keycode == ord('r') or keycode == ord('R'):
         # Example sequence string format: "[wheel]:[angle_deg]:[time_ms]"
         # Wheel 1 rotates 180 degrees over 1000ms, then Wheel 2 rotates -90 degrees over 500ms
-        command_str = "1:270:1000, 2:270:1000"
+        command_str = "1:270:300, 2:180:200, 2:-180:150, 1:-270:225"
         print(f"Key 'r' pressed: Initiating rotation sequence -> {command_str}")
         active_sequence = parse_rotation_string(command_str)
 
@@ -85,7 +86,7 @@ with mujoco.viewer.launch_passive(model, data, key_callback=key_callback) as vie
                 qpos_adr = model.jnt_qposadr[trnid]
                 
                 start_angle = data.qpos[qpos_adr]
-                target_angle_rad = start_angle + math.radians(current_step["target_deg"])
+                target_angle_rad = start_angle + np.radians(current_step["target_deg"])
                 step_start_time = data.time
             else:
                 print(f"Warning: Actuator '{actuator_name}' not found in model XML!")
@@ -105,11 +106,15 @@ with mujoco.viewer.launch_passive(model, data, key_callback=key_callback) as vie
                 
                 if elapsed < duration:
                     progress = elapsed / duration
-                    current_target_pos = start_angle + (target_angle_rad - start_angle) * progress
-                    data.ctrl[act_id] = current_target_pos
+                    data.ctrl[act_id] = start_angle + (target_angle_rad - start_angle) * progress
                 else:
+                    # Keep commanding the final target while the wheel catches up.
                     data.ctrl[act_id] = target_angle_rad
-                    current_step = None
+
+                    angle_error = abs(data.qpos[qpos_adr] - target_angle_rad)
+                    if angle_error < np.radians(2):  # within 2 degrees
+                        current_step = None
+
 
         # step physics forward
         mujoco.mj_step(model, data)

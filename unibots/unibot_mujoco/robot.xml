@@ -1,0 +1,1018 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<!-- Onshape https://cad.onshape.com/documents/bd815808ee74d6c6d0c89540/w/f462b0c8b80f68fb57454ec1/e/1b5d580eadd15049d3821498 -->
+<mujoco model="onshape_to_robot_6b0a10065f42c7.94299184">
+  <compiler angle="radian" meshdir="assets" autolimits="true"/>
+  <default>
+    <default class="onshape_to_robot_6b0a10065f42c7.94299184">
+      <joint frictionloss="0.1" armature="0.005"/>
+      <position kp="50" dampratio="1"/>
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2"/>
+      </default>
+      <default class="collision">
+        <geom group="3"/>
+      </default>
+    </default>
+  </default>
+  <worldbody>
+    <!-- Link body -->
+    <body name="body" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="body_freejoint"/>
+      <inertial pos="0.00457557 -0.00547816 0.127" mass="0.48907" fullinertia="0.00274472 0.00214893 0.0017894 -0.000101531 -0.000183229 0.000205342"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae -->
+      <geom type="mesh" class="visual" pos="-0.06 -0.035 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.06 -0.035 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part wheel_motor_mount -->
+      <geom type="mesh" class="visual" pos="-0 -0.08 0.077" quat="1 0 0 0" mesh="wheel_motor_mount" material="wheel_motor_mount_material"/>
+      <geom type="mesh" class="collision" pos="-0 -0.08 0.077" quat="1 0 0 0" mesh="wheel_motor_mount" material="wheel_motor_mount_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_2 -->
+      <geom type="mesh" class="visual" pos="-0.06 0.045 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.06 0.045 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part collector_mount_left -->
+      <geom type="mesh" class="visual" pos="0 0 0.077" quat="1 0 0 0" mesh="collector_mount_left" material="collector_mount_left_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.077" quat="1 0 0 0" mesh="collector_mount_left" material="collector_mount_left_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_3 -->
+      <geom type="mesh" class="visual" pos="0.025 0.09 0.0739" quat="0 1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.025 0.09 0.0739" quat="0 1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_4 -->
+      <geom type="mesh" class="visual" pos="-0.018 0.045 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.018 0.045 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part collector_2_backing -->
+      <geom type="mesh" class="visual" pos="0 0 0.077" quat="1 0 0 0" mesh="collector_2_backing" material="collector_2_backing_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.077" quat="1 0 0 0" mesh="collector_2_backing" material="collector_2_backing_material"/>
+      <!-- Part ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545 -->
+      <geom type="mesh" class="visual" pos="-0.0264 -0.035 0.1155" quat="0.5 -0.5 -0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <geom type="mesh" class="collision" pos="-0.0264 -0.035 0.1155" quat="0.5 -0.5 -0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <!-- Part chassis -->
+      <geom type="mesh" class="visual" pos="0 0 0.077" quat="1 0 0 0" mesh="chassis" material="chassis_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.077" quat="1 0 0 0" mesh="chassis" material="chassis_material"/>
+      <!-- Part collector_2_ramp -->
+      <geom type="mesh" class="visual" pos="0 0 0.077" quat="1 0 0 0" mesh="collector_2_ramp" material="collector_2_ramp_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.077" quat="1 0 0 0" mesh="collector_2_ramp" material="collector_2_ramp_material"/>
+      <!-- Part mr126 -->
+      <geom type="mesh" class="visual" pos="-0.09 0.1 0.224" quat="0.707107 0.707107 -0 -0" mesh="mr126" material="mr126_material"/>
+      <geom type="mesh" class="collision" pos="-0.09 0.1 0.224" quat="0.707107 0.707107 -0 -0" mesh="mr126" material="mr126_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_5 -->
+      <geom type="mesh" class="visual" pos="0.014 -0.0319 0.07" quat="0.707107 -0.707107 -0 -0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.014 -0.0319 0.07" quat="0.707107 -0.707107 -0 -0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_6 -->
+      <geom type="mesh" class="visual" pos="0.051 0.09 0.0739" quat="0 1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.051 0.09 0.0739" quat="0 1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_7 -->
+      <geom type="mesh" class="visual" pos="-0.06 0.079 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.06 0.079 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part collector_1_backing -->
+      <geom type="mesh" class="visual" pos="-0 0 0.077" quat="1 0 0 0" mesh="collector_1_backing" material="collector_1_backing_material"/>
+      <geom type="mesh" class="collision" pos="-0 0 0.077" quat="1 0 0 0" mesh="collector_1_backing" material="collector_1_backing_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_8 -->
+      <geom type="mesh" class="visual" pos="-0.035 -0.0475 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.035 -0.0475 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_9 -->
+      <geom type="mesh" class="visual" pos="0.018 -0.001 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.018 -0.001 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_10 -->
+      <geom type="mesh" class="visual" pos="-0.018 -0.035 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.018 -0.035 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_11 -->
+      <geom type="mesh" class="visual" pos="-0.015 0.0391 0.1325" quat="0.707107 -0.707107 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.015 0.0391 0.1325" quat="0.707107 -0.707107 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_2 -->
+      <geom type="mesh" class="visual" pos="0 -0.032 0.0746" quat="0 1 0 0" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <geom type="mesh" class="collision" pos="0 -0.032 0.0746" quat="0 1 0 0" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_12 -->
+      <geom type="mesh" class="visual" pos="0.018 0.045 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.018 0.045 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_13 -->
+      <geom type="mesh" class="visual" pos="0.018 -0.035 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.018 -0.035 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_3 -->
+      <geom type="mesh" class="visual" pos="0.0264 0.02 0.1155" quat="0.5 0.5 0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <geom type="mesh" class="collision" pos="0.0264 0.02 0.1155" quat="0.5 0.5 0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_14 -->
+      <geom type="mesh" class="visual" pos="-0.014 0.014 0.1094" quat="0 -1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.014 0.014 0.1094" quat="0 -1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part collector_1_ramp -->
+      <geom type="mesh" class="visual" pos="0 0 0.077" quat="1 0 0 0" mesh="collector_1_ramp" material="collector_1_ramp_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.077" quat="1 0 0 0" mesh="collector_1_ramp" material="collector_1_ramp_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_15 -->
+      <geom type="mesh" class="visual" pos="0.06 -0.001 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.06 -0.001 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_16 -->
+      <geom type="mesh" class="visual" pos="0.035 -0.0475 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.035 -0.0475 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part wheel_motor_mount_2 -->
+      <geom type="mesh" class="visual" pos="0 0.124 0.077" quat="0 0 0 1" mesh="wheel_motor_mount" material="wheel_motor_mount_material"/>
+      <geom type="mesh" class="collision" pos="0 0.124 0.077" quat="0 0 0 1" mesh="wheel_motor_mount" material="wheel_motor_mount_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_17 -->
+      <geom type="mesh" class="visual" pos="0.093 0.0289 0.229" quat="0.707107 0.707107 -0 -0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.093 0.0289 0.229" quat="0.707107 0.707107 -0 -0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_18 -->
+      <geom type="mesh" class="visual" pos="0.015 0.0391 0.1325" quat="0.707107 -0.707107 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.015 0.0391 0.1325" quat="0.707107 -0.707107 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part wheel_motor_mount_3 -->
+      <geom type="mesh" class="visual" pos="0 0 0.077" quat="1 0 0 0" mesh="wheel_motor_mount" material="wheel_motor_mount_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.077" quat="1 0 0 0" mesh="wheel_motor_mount" material="wheel_motor_mount_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_19 -->
+      <geom type="mesh" class="visual" pos="0.014 0.014 0.1094" quat="0 -1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.014 0.014 0.1094" quat="0 -1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_4 -->
+      <geom type="mesh" class="visual" pos="0.0264 -0.02 0.1155" quat="0.5 0.5 0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <geom type="mesh" class="collision" pos="0.0264 -0.02 0.1155" quat="0.5 0.5 0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_20 -->
+      <geom type="mesh" class="visual" pos="-0.035 -0.0775 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.035 -0.0775 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_21 -->
+      <geom type="mesh" class="visual" pos="0.018 0.079 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.018 0.079 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_22 -->
+      <geom type="mesh" class="visual" pos="0.093 0.0991 0.251" quat="0.707107 -0.707107 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.093 0.0991 0.251" quat="0.707107 -0.707107 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_5 -->
+      <geom type="mesh" class="visual" pos="-0.0264 0.02 0.1155" quat="0.5 -0.5 -0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <geom type="mesh" class="collision" pos="-0.0264 0.02 0.1155" quat="0.5 -0.5 -0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <!-- Part collector_mount_right -->
+      <geom type="mesh" class="visual" pos="0 0 0.077" quat="1 0 0 0" mesh="collector_mount_right" material="collector_mount_right_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.077" quat="1 0 0 0" mesh="collector_mount_right" material="collector_mount_right_material"/>
+      <!-- Part wheel_motor_mount_4 -->
+      <geom type="mesh" class="visual" pos="0 0.044 0.077" quat="0 0 0 1" mesh="wheel_motor_mount" material="wheel_motor_mount_material"/>
+      <geom type="mesh" class="collision" pos="0 0.044 0.077" quat="0 0 0 1" mesh="wheel_motor_mount" material="wheel_motor_mount_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_23 -->
+      <geom type="mesh" class="visual" pos="0.06 -0.035 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.06 -0.035 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_24 -->
+      <geom type="mesh" class="visual" pos="-0.014 -0.0319 0.07" quat="0.707107 -0.707107 -0 -0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.014 -0.0319 0.07" quat="0.707107 -0.707107 -0 -0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part collector_2_baseplate -->
+      <geom type="mesh" class="visual" pos="0 0 0.077" quat="1 0 0 -0" mesh="collector_2_baseplate" material="collector_2_baseplate_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.077" quat="1 0 0 -0" mesh="collector_2_baseplate" material="collector_2_baseplate_material"/>
+      <!-- Part ms24 -->
+      <geom type="mesh" class="visual" pos="-0.06995 -0.076 0.1145" quat="0 0 -0.707107 0.707107" mesh="ms24" material="ms24_material"/>
+      <geom type="mesh" class="collision" pos="-0.06995 -0.076 0.1145" quat="0 0 -0.707107 0.707107" mesh="ms24" material="ms24_material"/>
+      <!-- Part basket_backing -->
+      <geom type="mesh" class="visual" pos="0 0 0.077" quat="1 0 0 0" mesh="basket_backing" material="basket_backing_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.077" quat="1 0 0 0" mesh="basket_backing" material="basket_backing_material"/>
+      <!-- Part ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_6 -->
+      <geom type="mesh" class="visual" pos="0.0264 -0.035 0.1155" quat="0.5 0.5 0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <geom type="mesh" class="collision" pos="0.0264 -0.035 0.1155" quat="0.5 0.5 0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <!-- Part ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_7 -->
+      <geom type="mesh" class="visual" pos="-0.0264 -0.02 0.1155" quat="0.5 -0.5 -0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <geom type="mesh" class="collision" pos="-0.0264 -0.02 0.1155" quat="0.5 -0.5 -0.5 0.5" mesh="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545" material="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material"/>
+      <!-- Part backplate -->
+      <geom type="mesh" class="visual" pos="0 0 0.077" quat="1 0 0 0" mesh="backplate" material="backplate_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.077" quat="1 0 0 0" mesh="backplate" material="backplate_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_25 -->
+      <geom type="mesh" class="visual" pos="-0.051 0.09 0.0739" quat="0 1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.051 0.09 0.0739" quat="0 1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_26 -->
+      <geom type="mesh" class="visual" pos="0.093 0.0289 0.251" quat="0.707107 0.707107 -0 -0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.093 0.0289 0.251" quat="0.707107 0.707107 -0 -0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_27 -->
+      <geom type="mesh" class="visual" pos="-0.06 -0.001 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.06 -0.001 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_28 -->
+      <geom type="mesh" class="visual" pos="-0.025 0.09 0.0739" quat="0 1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.025 0.09 0.0739" quat="0 1 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_29 -->
+      <geom type="mesh" class="visual" pos="0.093 0.0991 0.229" quat="0.707107 -0.707107 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.093 0.0991 0.229" quat="0.707107 -0.707107 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ms24_2 -->
+      <geom type="mesh" class="visual" pos="0.06995 -0.076 0.1145" quat="0.707107 -0.707107 0 0" mesh="ms24" material="ms24_material"/>
+      <geom type="mesh" class="collision" pos="0.06995 -0.076 0.1145" quat="0.707107 -0.707107 0 0" mesh="ms24" material="ms24_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_30 -->
+      <geom type="mesh" class="visual" pos="0.06 0.045 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.06 0.045 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_31 -->
+      <geom type="mesh" class="visual" pos="-0.018 0.079 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.018 0.079 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_32 -->
+      <geom type="mesh" class="visual" pos="0.06 0.079 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.06 0.079 0.0901" quat="0 0 0 1" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_33 -->
+      <geom type="mesh" class="visual" pos="0.035 -0.0775 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="0.035 -0.0775 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_34 -->
+      <geom type="mesh" class="visual" pos="-0.018 -0.001 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <geom type="mesh" class="collision" pos="-0.018 -0.001 0.0901" quat="1 0 0 0" mesh="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae" material="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material"/>
+      <!-- Part corte_extrus_o5 -->
+      <geom type="mesh" class="visual" pos="-0.06 -0.018 0.0975" quat="1 0 0 0" mesh="corte_extrus_o5" material="corte_extrus_o5_material"/>
+      <geom type="mesh" class="collision" pos="-0.06 -0.018 0.0975" quat="1 0 0 0" mesh="corte_extrus_o5" material="corte_extrus_o5_material"/>
+      <!-- Part corte_extrus_o5_2 -->
+      <geom type="mesh" class="visual" pos="0.06 -0.018 0.0975" quat="0 0 0 1" mesh="corte_extrus_o5" material="corte_extrus_o5_material"/>
+      <geom type="mesh" class="collision" pos="0.06 -0.018 0.0975" quat="0 0 0 1" mesh="corte_extrus_o5" material="corte_extrus_o5_material"/>
+      <!-- Part corte_extrus_o5_3 -->
+      <geom type="mesh" class="visual" pos="-0.06 0.062 0.0975" quat="1 0 0 0" mesh="corte_extrus_o5" material="corte_extrus_o5_material"/>
+      <geom type="mesh" class="collision" pos="-0.06 0.062 0.0975" quat="1 0 0 0" mesh="corte_extrus_o5" material="corte_extrus_o5_material"/>
+      <!-- Part corte_extrus_o5_4 -->
+      <geom type="mesh" class="visual" pos="0.06 0.062 0.0975" quat="0 0 0 1" mesh="corte_extrus_o5" material="corte_extrus_o5_material"/>
+      <geom type="mesh" class="collision" pos="0.06 0.062 0.0975" quat="0 0 0 1" mesh="corte_extrus_o5" material="corte_extrus_o5_material"/>
+      <!-- Link wheel_right_body -->
+      <body name="wheel_right_body" pos="-0.0665 -0.018 0.0975" quat="0.701788 -0.0865695 0.701788 -0.0865695">
+        <!-- Joint from body to wheel_right_body -->
+        <joint axis="0 0 1" name="wheel-fr" type="hinge"/>
+        <inertial pos="-0 0 -0.016" mass="0.0130726" fullinertia="6.62082e-06 6.62082e-06 1.22624e-05 0 0 0"/>
+        <!-- Part steel_dowel_m3x30 -->
+        <geom type="mesh" class="visual" pos="-0.0137132 0.0287132 -0.0053934" quat="0.353553 0.353553 -0.853553 0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0137132 0.0287132 -0.0053934" quat="0.353553 0.353553 -0.853553 0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_2 -->
+        <geom type="mesh" class="visual" pos="0.03 -0.0106066 -0.0053934" quat="0.270598 -0.653281 -0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.03 -0.0106066 -0.0053934" quat="0.270598 -0.653281 -0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_3 -->
+        <geom type="mesh" class="visual" pos="-0.0287132 -0.0137132 -0.0053934" quat="0.146447 0.853553 -0.353553 0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0287132 -0.0137132 -0.0053934" quat="0.146447 0.853553 -0.353553 0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_4 -->
+        <geom type="mesh" class="visual" pos="-0.0106066 -0.03 -0.0053934" quat="0.270598 -0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0106066 -0.03 -0.0053934" quat="0.270598 -0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part wheel_right_body -->
+        <geom type="mesh" class="visual" pos="-0 0 -0.166" quat="0.5 0.5 0.5 -0.5" mesh="wheel_right_body" material="wheel_right_body_material"/>
+        <geom type="mesh" class="collision" pos="-0 0 -0.166" quat="0.5 0.5 0.5 -0.5" mesh="wheel_right_body" material="wheel_right_body_material" friction="0.6 0.005 0.0001"/>
+        <!-- Part steel_dowel_m3x30_5 -->
+        <geom type="mesh" class="visual" pos="-0.03 0.0106066 -0.0053934" quat="0.270598 0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.03 0.0106066 -0.0053934" quat="0.270598 0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_6 -->
+        <geom type="mesh" class="visual" pos="0.0287132 0.0137132 -0.0053934" quat="0.353553 -0.353553 -0.853553 -0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0287132 0.0137132 -0.0053934" quat="0.353553 -0.353553 -0.853553 -0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_7 -->
+        <geom type="mesh" class="visual" pos="0.0106066 0.03 -0.0053934" quat="0.270598 -0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0106066 0.03 -0.0053934" quat="0.270598 -0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_8 -->
+        <geom type="mesh" class="visual" pos="0.0137132 -0.0287132 -0.0053934" quat="0.146447 -0.853553 -0.353553 -0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0137132 -0.0287132 -0.0053934" quat="0.146447 -0.853553 -0.353553 -0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part wheel_right_body_2 -->
+        <geom type="mesh" class="visual" pos="-0 0 0.134" quat="0.5 0.5 -0.5 0.5" mesh="wheel_right_body" material="wheel_right_body_material"/>
+        <geom type="mesh" class="collision" pos="-0 0 0.134" quat="0.5 0.5 -0.5 0.5" mesh="wheel_right_body" material="wheel_right_body_material" friction="0.6 0.005 0.0001"/>
+        <!-- Link wheel_right_roller -->
+        <body name="wheel_right_roller" pos="0.00898026 -0.03 -0.0249803" quat="0.177163 -0.818913 0.42771 -0.339205">
+          <!-- Joint from wheel_right_body to wheel_right_roller -->
+          <joint axis="0 0 1" name="wheel_right_roller_1"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_2 -->
+        <body name="wheel_right_roller_2" pos="-0.0148632 -0.0275632 -0.0249803" quat="0.0338693 -0.592899 0.708536 -0.381182">
+          <!-- Joint from wheel_right_body to wheel_right_roller_2 -->
+          <joint axis="0 0 1" name="wheel_right_roller_2"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_2 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_3 -->
+        <body name="wheel_right_roller_3" pos="-0.03 -0.00898026 -0.0249803" quat="0.339205 0.818913 -0.42771 0.177163">
+          <!-- Joint from wheel_right_body to wheel_right_roller_3 -->
+          <joint axis="0 0 1" name="wheel_right_roller_3"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_3 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_4 -->
+        <body name="wheel_right_roller_4" pos="-0.0275632 0.0148632 -0.0249803" quat="0.381182 0.592899 -0.708536 0.0338693">
+          <!-- Joint from wheel_right_body to wheel_right_roller_4 -->
+          <joint axis="0 0 1" name="wheel_right_roller_4"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_4 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_5 -->
+        <body name="wheel_right_roller_5" pos="-0.00898026 0.03 -0.0249803" quat="0.177163 0.818913 -0.42771 -0.339205">
+          <!-- Joint from wheel_right_body to wheel_right_roller_5 -->
+          <joint axis="0 0 1" name="wheel_right_roller_5"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_5 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_6 -->
+        <body name="wheel_right_roller_6" pos="0.0148632 0.0275632 -0.0249803" quat="0.245587 -0.920254 0.0817678 0.293485">
+          <!-- Joint from wheel_right_body to wheel_right_roller_6 -->
+          <joint axis="0 0 1" name="wheel_right_roller_6"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_6 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_7 -->
+        <body name="wheel_right_roller_7" pos="0.03 0.00898026 -0.0249803" quat="0.339205 -0.818913 0.42771 0.177163">
+          <!-- Joint from wheel_right_body to wheel_right_roller_7 -->
+          <joint axis="0 0 1" name="wheel_right_roller_7"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_7 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_8 -->
+        <body name="wheel_right_roller_8" pos="0.0275632 -0.0148632 -0.0249803" quat="0.293485 -0.920254 0.0817678 -0.245587">
+          <!-- Joint from wheel_right_body to wheel_right_roller_8 -->
+          <joint axis="0 0 1" name="wheel_right_roller_8"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_8 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+      </body>
+      <!-- Link wheel_left_body -->
+      <body name="wheel_left_body" pos="0.0665 -0.018 0.0975" quat="0.0865695 0.701788 -0.0865695 -0.701788">
+        <!-- Joint from body to wheel_left_body -->
+        <joint axis="0 0 1" name="wheel-fl" type="hinge"/>
+        <inertial pos="-0 0 -0.016" mass="0.0130726" fullinertia="6.62082e-06 6.62082e-06 1.22624e-05 -0 0 -0"/>
+        <!-- Part steel_dowel_m3x30_9 -->
+        <geom type="mesh" class="visual" pos="0.0137132 0.0287132 -0.0053934" quat="0.353553 0.353553 0.853553 -0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0137132 0.0287132 -0.0053934" quat="0.353553 0.353553 0.853553 -0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_10 -->
+        <geom type="mesh" class="visual" pos="0.0287132 -0.0137132 -0.0053934" quat="0.146447 0.853553 0.353553 -0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0287132 -0.0137132 -0.0053934" quat="0.146447 0.853553 0.353553 -0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part wheel_left_body -->
+        <geom type="mesh" class="visual" pos="0 0 -0.016" quat="0.5 -0.5 -0.5 -0.5" mesh="wheel_left_body" material="wheel_left_body_material"/>
+        <geom type="mesh" class="collision" pos="0 0 -0.016" quat="0.5 -0.5 -0.5 -0.5" mesh="wheel_left_body" material="wheel_left_body_material" friction="0.6 0.005 0.0001"/>
+        <!-- Part steel_dowel_m3x30_11 -->
+        <geom type="mesh" class="visual" pos="-0.0287132 0.0137132 -0.0053934" quat="0.353553 -0.353553 0.853553 0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0287132 0.0137132 -0.0053934" quat="0.353553 -0.353553 0.853553 0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_12 -->
+        <geom type="mesh" class="visual" pos="-0.0137132 -0.0287132 -0.0053934" quat="0.146447 -0.853553 0.353553 0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0137132 -0.0287132 -0.0053934" quat="0.146447 -0.853553 0.353553 0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_13 -->
+        <geom type="mesh" class="visual" pos="-0.0106066 0.03 -0.0053934" quat="0.270598 -0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0106066 0.03 -0.0053934" quat="0.270598 -0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_14 -->
+        <geom type="mesh" class="visual" pos="-0.03 -0.0106066 -0.0053934" quat="0.270598 -0.653281 0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.03 -0.0106066 -0.0053934" quat="0.270598 -0.653281 0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part wheel_left_body_2 -->
+        <geom type="mesh" class="visual" pos="-0 0 -0.016" quat="0.5 -0.5 0.5 0.5" mesh="wheel_left_body" material="wheel_left_body_material"/>
+        <geom type="mesh" class="collision" pos="-0 0 -0.016" quat="0.5 -0.5 0.5 0.5" mesh="wheel_left_body" material="wheel_left_body_material" friction="0.6 0.005 0.0001"/>
+        <!-- Part steel_dowel_m3x30_15 -->
+        <geom type="mesh" class="visual" pos="0.0106066 -0.03 -0.0053934" quat="0.270598 -0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0106066 -0.03 -0.0053934" quat="0.270598 -0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_16 -->
+        <geom type="mesh" class="visual" pos="0.03 0.0106066 -0.0053934" quat="0.270598 0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.03 0.0106066 -0.0053934" quat="0.270598 0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Link wheel_left_roller -->
+        <body name="wheel_left_roller" pos="0.0275632 0.0148632 -0.0249803" quat="0.245587 -0.0817678 0.920254 -0.293485">
+          <!-- Joint from wheel_left_body to wheel_left_roller -->
+          <joint axis="0 0 1" name="wheel_left_roller_9"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller -->
+          <geom type="mesh" class="visual" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_2 -->
+        <body name="wheel_left_roller_2" pos="0.00898026 0.03 -0.0249803" quat="0.339205 -0.42771 0.818913 -0.177163">
+          <!-- Joint from wheel_left_body to wheel_left_roller_2 -->
+          <joint axis="0 0 1" name="wheel_left_roller_10"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_2 -->
+          <geom type="mesh" class="visual" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_3 -->
+        <body name="wheel_left_roller_3" pos="-0.0148632 0.0275632 -0.0249803" quat="0.381182 -0.708536 0.592899 -0.0338693">
+          <!-- Joint from wheel_left_body to wheel_left_roller_3 -->
+          <joint axis="0 0 1" name="wheel_left_roller_11"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_3 -->
+          <geom type="mesh" class="visual" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_4 -->
+        <body name="wheel_left_roller_4" pos="-0.03 0.00898026 -0.0249803" quat="0.177163 -0.42771 0.818913 0.339205">
+          <!-- Joint from wheel_left_body to wheel_left_roller_4 -->
+          <joint axis="0 0 1" name="wheel_left_roller_12"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_4 -->
+          <geom type="mesh" class="visual" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_5 -->
+        <body name="wheel_left_roller_5" pos="-0.0275632 -0.0148632 -0.0249803" quat="0.0338693 -0.708536 0.592899 0.381182">
+          <!-- Joint from wheel_left_body to wheel_left_roller_5 -->
+          <joint axis="0 0 1" name="wheel_left_roller_13"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_5 -->
+          <geom type="mesh" class="visual" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_6 -->
+        <body name="wheel_left_roller_6" pos="-0.00898026 -0.03 -0.0249803" quat="0.114581 0.881495 -0.276622 -0.365127">
+          <!-- Joint from wheel_left_body to wheel_left_roller_6 -->
+          <joint axis="0 0 1" name="wheel_left_roller_14"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_6 -->
+          <geom type="mesh" class="visual" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_7 -->
+        <body name="wheel_left_roller_7" pos="0.0148632 -0.0275632 -0.0249803" quat="0.293485 0.0817678 -0.920254 0.245587">
+          <!-- Joint from wheel_left_body to wheel_left_roller_7 -->
+          <joint axis="0 0 1" name="wheel_left_roller_15"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_7 -->
+          <geom type="mesh" class="visual" pos="0 0.03 -0.0127" quat="0.653281 0.653281 0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="0 0.03 -0.0127" quat="0.653281 0.653281 0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_8 -->
+        <body name="wheel_left_roller_8" pos="0.03 -0.00898026 -0.0249803" quat="0.177163 0.42771 -0.818913 0.339205">
+          <!-- Joint from wheel_left_body to wheel_left_roller_8 -->
+          <joint axis="0 0 1" name="wheel_left_roller_16"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_8 -->
+          <geom type="mesh" class="visual" pos="0 0.03 -0.0127" quat="0.653281 0.653281 0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="0 0.03 -0.0127" quat="0.653281 0.653281 0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+      </body>
+      <!-- Link wheel_right_body_2 -->
+      <body name="wheel_right_body_2" pos="-0.0665 0.062 0.0975" quat="0.701788 -0.0865695 0.701788 -0.0865695">
+        <!-- Joint from body to wheel_right_body_2 -->
+        <joint axis="0 0 1" name="wheel-br" type="hinge"/>
+        <inertial pos="-0 0 -0.016" mass="0.0130726" fullinertia="6.62082e-06 6.62082e-06 1.22624e-05 0 0 0"/>
+        <!-- Part steel_dowel_m3x30_17 -->
+        <geom type="mesh" class="visual" pos="-0.0137132 0.0287132 -0.0053934" quat="0.353553 0.353553 -0.853553 0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0137132 0.0287132 -0.0053934" quat="0.353553 0.353553 -0.853553 0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_18 -->
+        <geom type="mesh" class="visual" pos="0.03 -0.0106066 -0.0053934" quat="0.270598 -0.653281 -0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.03 -0.0106066 -0.0053934" quat="0.270598 -0.653281 -0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_19 -->
+        <geom type="mesh" class="visual" pos="-0.0287132 -0.0137132 -0.0053934" quat="0.146447 0.853553 -0.353553 0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0287132 -0.0137132 -0.0053934" quat="0.146447 0.853553 -0.353553 0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_20 -->
+        <geom type="mesh" class="visual" pos="-0.0106066 -0.03 -0.0053934" quat="0.270598 -0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0106066 -0.03 -0.0053934" quat="0.270598 -0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part wheel_right_body_3 -->
+        <geom type="mesh" class="visual" pos="0 0 -0.166" quat="0.5 0.5 0.5 -0.5" mesh="wheel_right_body" material="wheel_right_body_material"/>
+        <geom type="mesh" class="collision" pos="0 0 -0.166" quat="0.5 0.5 0.5 -0.5" mesh="wheel_right_body" material="wheel_right_body_material" friction="0.6 0.005 0.0001"/>
+        <!-- Part steel_dowel_m3x30_21 -->
+        <geom type="mesh" class="visual" pos="-0.03 0.0106066 -0.0053934" quat="0.270598 0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.03 0.0106066 -0.0053934" quat="0.270598 0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_22 -->
+        <geom type="mesh" class="visual" pos="0.0287132 0.0137132 -0.0053934" quat="0.353553 -0.353553 -0.853553 -0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0287132 0.0137132 -0.0053934" quat="0.353553 -0.353553 -0.853553 -0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_23 -->
+        <geom type="mesh" class="visual" pos="0.0106066 0.03 -0.0053934" quat="0.270598 -0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0106066 0.03 -0.0053934" quat="0.270598 -0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_24 -->
+        <geom type="mesh" class="visual" pos="0.0137132 -0.0287132 -0.0053934" quat="0.146447 -0.853553 -0.353553 -0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0137132 -0.0287132 -0.0053934" quat="0.146447 -0.853553 -0.353553 -0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part wheel_right_body_4 -->
+        <geom type="mesh" class="visual" pos="0 0 0.134" quat="0.5 0.5 -0.5 0.5" mesh="wheel_right_body" material="wheel_right_body_material"/>
+        <geom type="mesh" class="collision" pos="0 0 0.134" quat="0.5 0.5 -0.5 0.5" mesh="wheel_right_body" material="wheel_right_body_material" friction="0.6 0.005 0.0001"/>
+        <!-- Link wheel_right_roller_9 -->
+        <body name="wheel_right_roller_9" pos="0.00898026 -0.03 -0.0249803" quat="0.177163 -0.818913 0.42771 -0.339205">
+          <!-- Joint from wheel_right_body_2 to wheel_right_roller_9 -->
+          <joint axis="0 0 1" name="wheel_right_roller_9"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_9 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_10 -->
+        <body name="wheel_right_roller_10" pos="-0.0148632 -0.0275632 -0.0249803" quat="0.0338693 -0.592899 0.708536 -0.381182">
+          <!-- Joint from wheel_right_body_2 to wheel_right_roller_10 -->
+          <joint axis="0 0 1" name="wheel_right_roller_10"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_10 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_11 -->
+        <body name="wheel_right_roller_11" pos="-0.03 -0.00898026 -0.0249803" quat="0.339205 0.818913 -0.42771 0.177163">
+          <!-- Joint from wheel_right_body_2 to wheel_right_roller_11 -->
+          <joint axis="0 0 1" name="wheel_right_roller_11"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_11 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_12 -->
+        <body name="wheel_right_roller_12" pos="-0.0275632 0.0148632 -0.0249803" quat="0.381182 0.592899 -0.708536 0.0338693">
+          <!-- Joint from wheel_right_body_2 to wheel_right_roller_12 -->
+          <joint axis="0 0 1" name="wheel_right_roller_12"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_12 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_13 -->
+        <body name="wheel_right_roller_13" pos="-0.00898026 0.03 -0.0249803" quat="0.177163 0.818913 -0.42771 -0.339205">
+          <!-- Joint from wheel_right_body_2 to wheel_right_roller_13 -->
+          <joint axis="0 0 1" name="wheel_right_roller_13"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_13 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_14 -->
+        <body name="wheel_right_roller_14" pos="0.0148632 0.0275632 -0.0249803" quat="0.245587 -0.920254 0.0817678 0.293485">
+          <!-- Joint from wheel_right_body_2 to wheel_right_roller_14 -->
+          <joint axis="0 0 1" name="wheel_right_roller_14"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_14 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_15 -->
+        <body name="wheel_right_roller_15" pos="0.03 0.00898026 -0.0249803" quat="0.339205 -0.818913 0.42771 0.177163">
+          <!-- Joint from wheel_right_body_2 to wheel_right_roller_15 -->
+          <joint axis="0 0 1" name="wheel_right_roller_15"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_15 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_right_roller_16 -->
+        <body name="wheel_right_roller_16" pos="0.0275632 -0.0148632 -0.0249803" quat="0.293485 -0.920254 0.0817678 -0.245587">
+          <!-- Joint from wheel_right_body_2 to wheel_right_roller_16 -->
+          <joint axis="0 0 1" name="wheel_right_roller_16"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_right_roller_16 -->
+          <geom type="mesh" class="visual" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material"/>
+          <geom type="mesh" class="collision" pos="0.106066 -0.03 -0.118766" quat="0.653281 -0.653281 0.270598 0.270598" mesh="wheel_right_roller" material="wheel_right_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+      </body>
+      <!-- Link wheel_left_body_2 -->
+      <body name="wheel_left_body_2" pos="0.0665 0.062 0.0975" quat="0.0865695 0.701788 -0.0865695 -0.701788">
+        <!-- Joint from body to wheel_left_body_2 -->
+        <joint axis="0 0 1" name="wheel-bl" type="hinge"/>
+        <inertial pos="-0 0 -0.016" mass="0.0130726" fullinertia="6.62082e-06 6.62082e-06 1.22624e-05 -0 0 -0"/>
+        <!-- Part steel_dowel_m3x30_25 -->
+        <geom type="mesh" class="visual" pos="0.0137132 0.0287132 -0.0053934" quat="0.353553 0.353553 0.853553 -0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0137132 0.0287132 -0.0053934" quat="0.353553 0.353553 0.853553 -0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_26 -->
+        <geom type="mesh" class="visual" pos="0.0287132 -0.0137132 -0.0053934" quat="0.146447 0.853553 0.353553 -0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0287132 -0.0137132 -0.0053934" quat="0.146447 0.853553 0.353553 -0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part wheel_left_body_3 -->
+        <geom type="mesh" class="visual" pos="0 -0 -0.016" quat="0.5 -0.5 -0.5 -0.5" mesh="wheel_left_body" material="wheel_left_body_material"/>
+        <geom type="mesh" class="collision" pos="0 -0 -0.016" quat="0.5 -0.5 -0.5 -0.5" mesh="wheel_left_body" material="wheel_left_body_material" friction="0.6 0.005 0.0001"/>
+        <!-- Part steel_dowel_m3x30_27 -->
+        <geom type="mesh" class="visual" pos="-0.0287132 0.0137132 -0.0053934" quat="0.353553 -0.353553 0.853553 0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0287132 0.0137132 -0.0053934" quat="0.353553 -0.353553 0.853553 0.146447" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_28 -->
+        <geom type="mesh" class="visual" pos="-0.0137132 -0.0287132 -0.0053934" quat="0.146447 -0.853553 0.353553 0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0137132 -0.0287132 -0.0053934" quat="0.146447 -0.853553 0.353553 0.353553" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_29 -->
+        <geom type="mesh" class="visual" pos="-0.0106066 0.03 -0.0053934" quat="0.270598 -0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.0106066 0.03 -0.0053934" quat="0.270598 -0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_30 -->
+        <geom type="mesh" class="visual" pos="-0.03 -0.0106066 -0.0053934" quat="0.270598 -0.653281 0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="-0.03 -0.0106066 -0.0053934" quat="0.270598 -0.653281 0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part wheel_left_body_4 -->
+        <geom type="mesh" class="visual" pos="-0 0 -0.016" quat="0.5 -0.5 0.5 0.5" mesh="wheel_left_body" material="wheel_left_body_material"/>
+        <geom type="mesh" class="collision" pos="-0 0 -0.016" quat="0.5 -0.5 0.5 0.5" mesh="wheel_left_body" material="wheel_left_body_material" friction="0.6 0.005 0.0001"/>
+        <!-- Part steel_dowel_m3x30_31 -->
+        <geom type="mesh" class="visual" pos="0.0106066 -0.03 -0.0053934" quat="0.270598 -0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.0106066 -0.03 -0.0053934" quat="0.270598 -0.653281 -0.653281 0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Part steel_dowel_m3x30_32 -->
+        <geom type="mesh" class="visual" pos="0.03 0.0106066 -0.0053934" quat="0.270598 0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <geom type="mesh" class="collision" pos="0.03 0.0106066 -0.0053934" quat="0.270598 0.653281 0.653281 -0.270598" mesh="steel_dowel_m3x30" material="steel_dowel_m3x30_material"/>
+        <!-- Link wheel_left_roller_9 -->
+        <body name="wheel_left_roller_9" pos="0.0275632 0.0148632 -0.0249803" quat="0.245587 -0.0817678 0.920254 -0.293485">
+          <!-- Joint from wheel_left_body_2 to wheel_left_roller_9 -->
+          <joint axis="0 0 1" name="wheel_left_roller_1"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_9 -->
+          <geom type="mesh" class="visual" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_10 -->
+        <body name="wheel_left_roller_10" pos="0.00898026 0.03 -0.0249803" quat="0.339205 -0.42771 0.818913 -0.177163">
+          <!-- Joint from wheel_left_body_2 to wheel_left_roller_10 -->
+          <joint axis="0 0 1" name="wheel_left_roller_2"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_10 -->
+          <geom type="mesh" class="visual" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_11 -->
+        <body name="wheel_left_roller_11" pos="-0.0148632 0.0275632 -0.0249803" quat="0.381182 -0.708536 0.592899 -0.0338693">
+          <!-- Joint from wheel_left_body_2 to wheel_left_roller_11 -->
+          <joint axis="0 0 1" name="wheel_left_roller_3"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_11 -->
+          <geom type="mesh" class="visual" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_12 -->
+        <body name="wheel_left_roller_12" pos="-0.03 0.00898026 -0.0249803" quat="0.177163 -0.42771 0.818913 0.339205">
+          <!-- Joint from wheel_left_body_2 to wheel_left_roller_12 -->
+          <joint axis="0 0 1" name="wheel_left_roller_4"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_12 -->
+          <geom type="mesh" class="visual" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_13 -->
+        <body name="wheel_left_roller_13" pos="-0.0275632 -0.0148632 -0.0249803" quat="0.0338693 -0.708536 0.592899 0.381182">
+          <!-- Joint from wheel_left_body_2 to wheel_left_roller_13 -->
+          <joint axis="0 0 1" name="wheel_left_roller_5"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_13 -->
+          <geom type="mesh" class="visual" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="-0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_14 -->
+        <body name="wheel_left_roller_14" pos="-0.00898026 -0.03 -0.0249803" quat="0.114581 0.881495 -0.276622 -0.365127">
+          <!-- Joint from wheel_left_body_2 to wheel_left_roller_14 -->
+          <joint axis="0 0 1" name="wheel_left_roller_6"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_14 -->
+          <geom type="mesh" class="visual" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="0 -0.03 -0.0127" quat="0.653281 -0.653281 -0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_15 -->
+        <body name="wheel_left_roller_15" pos="0.0148632 -0.0275632 -0.0249803" quat="0.293485 0.0817678 -0.920254 0.245587">
+          <!-- Joint from wheel_left_body_2 to wheel_left_roller_15 -->
+          <joint axis="0 0 1" name="wheel_left_roller_7"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_15 -->
+          <geom type="mesh" class="visual" pos="0 0.03 -0.0127" quat="0.653281 0.653281 0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="0 0.03 -0.0127" quat="0.653281 0.653281 0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+        <!-- Link wheel_left_roller_16 -->
+        <body name="wheel_left_roller_16" pos="0.03 -0.00898026 -0.0249803" quat="0.177163 0.42771 -0.818913 0.339205">
+          <!-- Joint from wheel_left_body_2 to wheel_left_roller_16 -->
+          <joint axis="0 0 1" name="wheel_left_roller_8"/>
+          <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+          <!-- Part wheel_left_roller_16 -->
+          <geom type="mesh" class="visual" pos="0 0.03 -0.0127" quat="0.653281 0.653281 0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material"/>
+          <geom type="mesh" class="collision" pos="0 0.03 -0.0127" quat="0.653281 0.653281 0.270598 -0.270598" mesh="wheel_left_roller" material="wheel_left_roller_material" friction="0.6 0.005 0.0001"/>
+        </body>
+      </body>
+      <!-- Link sweep_arm_left -->
+      <body name="sweep_arm_left" pos="0.0799 -0.076 0.06885" quat="0.707107 0 -0 -0.707107">
+        <!-- Joint from body to sweep_arm_left -->
+        <joint axis="0 0 1" name="arm-left" type="hinge" range="0.0 1.5707963267948966"/>
+        <inertial pos="0.00474333 -0.0224419 -0.00133113" mass="0.0221433" fullinertia="1.00052e-05 6.5934e-06 1.52932e-05 5.69319e-07 -6.96775e-07 2.94271e-07"/>
+        <!-- Part 25t_servo_horn -->
+        <geom type="mesh" class="visual" pos="0 0 0.00105" quat="0 1 0 0" mesh="25t_servo_horn" material="25t_servo_horn_material"/>
+        <geom type="mesh" class="collision" pos="0 0 0.00105" quat="0 1 0 0" mesh="25t_servo_horn" material="25t_servo_horn_material"/>
+        <!-- Part sweep_arm_left -->
+        <geom type="mesh" class="visual" pos="-0.076 -0.08 -0.0066" quat="0.707107 -0 -0 0.707107" mesh="sweep_arm_left" material="sweep_arm_left_material"/>
+        <geom type="mesh" class="collision" pos="-0.076 -0.08 -0.0066" quat="0.707107 -0 -0 0.707107" mesh="sweep_arm_left" material="sweep_arm_left_material"/>
+      </body>
+      <!-- Link sweep_arm_right -->
+      <body name="sweep_arm_right" pos="-0.0799 -0.076 0.06885" quat="0.707107 -0 -0 0.707107">
+        <!-- Joint from body to sweep_arm_right -->
+        <joint axis="0 0 1" name="arm-right" type="hinge" range="-1.5707963267948966 0.0"/>
+        <inertial pos="-0.00474333 -0.0224419 -0.00133113" mass="0.0221433" fullinertia="1.00052e-05 6.5934e-06 1.52932e-05 -5.69319e-07 6.96775e-07 2.94271e-07"/>
+        <!-- Part sweep_arm_right -->
+        <geom type="mesh" class="visual" pos="0.076 -0.08 -0.0066" quat="0.707107 0 0 -0.707107" mesh="sweep_arm_right" material="sweep_arm_right_material"/>
+        <geom type="mesh" class="collision" pos="0.076 -0.08 -0.0066" quat="0.707107 0 0 -0.707107" mesh="sweep_arm_right" material="sweep_arm_right_material"/>
+        <!-- Part 25t_servo_horn_2 -->
+        <geom type="mesh" class="visual" pos="0 0 0.00105" quat="0 1 0 0" mesh="25t_servo_horn" material="25t_servo_horn_material"/>
+        <geom type="mesh" class="collision" pos="0 0 0.00105" quat="0 1 0 0" mesh="25t_servo_horn" material="25t_servo_horn_material"/>
+      </body>
+      <!-- Link collector_1 -->
+      <body name="collector_1" pos="-0.018 -0.0945 0.1185" quat="0.5 -0.5 -0.5 0.5">
+        <!-- Joint from body to collector_1 -->
+        <joint axis="0 0 1" name="collector-1" type="hinge" range="-4.712388980384689 8.881784197001252e-16"/>
+        <inertial pos="-0 -0 -0.018" mass="0.0110015" fullinertia="1.12164e-05 1.19791e-06 1.0038e-05 0 0 0"/>
+        <!-- Part collector_1 -->
+        <geom type="mesh" class="visual" pos="0.0945 0.0415 -0.018" quat="0.5 0.5 0.5 -0.5" mesh="collector_1" material="collector_1_material"/>
+        <geom type="mesh" class="collision" pos="0.0945 0.0415 -0.018" quat="0.5 0.5 0.5 -0.5" mesh="collector_1" material="collector_1_material"/>
+      </body>
+      <!-- Link col_2_wheel_2 -->
+      <body name="col_2_wheel_2" pos="-0.018 -0.032 0.1865" quat="0.707107 0 -0.707107 0">
+        <!-- Joint from body to col_2_wheel_2 -->
+        <joint axis="0 0 1" name="collector-2" type="hinge" range="-3.141592653589793 0.0"/>
+        <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+        <!-- Part wheel_2b -->
+        <geom type="mesh" class="visual" pos="0 0 -0.018" quat="0.5 0.5 0.5 -0.5" mesh="wheel_2b" material="wheel_2b_material"/>
+        <geom type="mesh" class="collision" pos="0 0 -0.018" quat="0.5 0.5 0.5 -0.5" mesh="wheel_2b" material="wheel_2b_material"/>
+        <!-- Part wheel_2a -->
+        <geom type="mesh" class="visual" pos="0 0 -0.018" quat="0.5 0.5 0.5 -0.5" mesh="wheel_2a" material="wheel_2a_material"/>
+        <geom type="mesh" class="collision" pos="0 0 -0.018" quat="0.5 0.5 0.5 -0.5" mesh="wheel_2a" material="wheel_2a_material"/>
+      </body>
+      <!-- Link basket_platform -->
+      <body name="basket_platform" pos="-0.09 0.1 0.224" quat="0.668583 -0.668583 0.230211 0.230211">
+        <!-- Joint from body to basket_platform -->
+        <joint axis="0 0 1" name="basket" type="hinge" range="-1.4486232791552935 0.0"/>
+        <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+        <!-- Part basket_platform -->
+        <geom type="mesh" class="visual" pos="0.09 0.147 -0.1" quat="0.707107 0.707107 0 -0" mesh="basket_platform" material="basket_platform_material"/>
+        <geom type="mesh" class="collision" pos="0.09 0.147 -0.1" quat="0.707107 0.707107 0 -0" mesh="basket_platform" material="basket_platform_material"/>
+      </body>
+    </body>
+    <!-- Link arena -->
+    <body name="arena" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part scoring_wall -->
+      <geom type="mesh" class="visual" pos="-0 0 0" quat="0.707107 0 0 0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="-0 0 0" quat="0.707107 0 0 0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part scoring_wall_2 -->
+      <geom type="mesh" class="visual" pos="0 -0.78 0" quat="0.707107 0 0 0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="0 -0.78 0" quat="0.707107 0 0 0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part scoring_wall_3 -->
+      <geom type="mesh" class="visual" pos="0 0 0" quat="0 0 0 1" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0" quat="0 0 0 1" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part wall -->
+      <geom type="mesh" class="visual" pos="0 0 0" quat="1 0 0 0" mesh="wall" material="wall_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0" quat="1 0 0 0" mesh="wall" material="wall_material"/>
+      <!-- Part scoring_base -->
+      <geom type="mesh" class="visual" pos="-0 0 0" quat="0.707107 0 0 -0.707107" mesh="scoring_base" material="scoring_base_material"/>
+      <geom type="mesh" class="collision" pos="-0 0 0" quat="0.707107 0 0 -0.707107" mesh="scoring_base" material="scoring_base_material"/>
+      <!-- Part scoring_back -->
+      <geom type="mesh" class="visual" pos="0 0 0" quat="0 0 0 1" mesh="scoring_back" material="scoring_back_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0" quat="0 0 0 1" mesh="scoring_back" material="scoring_back_material"/>
+      <!-- Part scoring_base_2 -->
+      <geom type="mesh" class="visual" pos="-0 0 0" quat="0.707107 0 0 0.707107" mesh="scoring_base" material="scoring_base_material"/>
+      <geom type="mesh" class="collision" pos="-0 0 0" quat="0.707107 0 0 0.707107" mesh="scoring_base" material="scoring_base_material"/>
+      <!-- Part floor -->
+      <geom type="mesh" class="visual" pos="0 0 0" quat="1 0 0 0" mesh="floor" material="floor_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0" quat="1 0 0 0" mesh="floor" material="floor_material"/>
+      <!-- Part scoring_base_3 -->
+      <geom type="mesh" class="visual" pos="0 0 0" quat="0 0 0 1" mesh="scoring_base" material="scoring_base_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0" quat="0 0 0 1" mesh="scoring_base" material="scoring_base_material"/>
+      <!-- Part scoring_wall_4 -->
+      <geom type="mesh" class="visual" pos="-0 0 0" quat="0.707107 0 0 -0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="-0 0 0" quat="0.707107 0 0 -0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part scoring_base_4 -->
+      <geom type="mesh" class="visual" pos="0 0 0" quat="1 0 0 0" mesh="scoring_base" material="scoring_base_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0" quat="1 0 0 0" mesh="scoring_base" material="scoring_base_material"/>
+      <!-- Part scoring_wall_5 -->
+      <geom type="mesh" class="visual" pos="-0 0.78 0" quat="0.707107 0 0 -0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="-0 0.78 0" quat="0.707107 0 0 -0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part scoring_wall_6 -->
+      <geom type="mesh" class="visual" pos="0 0 0" quat="1 0 0 0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0" quat="1 0 0 0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part wall_2 -->
+      <geom type="mesh" class="visual" pos="0 0 0" quat="0.707107 0 0 -0.707107" mesh="wall" material="wall_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0" quat="0.707107 0 0 -0.707107" mesh="wall" material="wall_material"/>
+      <!-- Part scoring_wall_7 -->
+      <geom type="mesh" class="visual" pos="-0.78 0 0" quat="1 0 0 0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="-0.78 0 0" quat="1 0 0 0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part scoring_back_2 -->
+      <geom type="mesh" class="visual" pos="0 0 0" quat="1 0 0 0" mesh="scoring_back" material="scoring_back_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0" quat="1 0 0 0" mesh="scoring_back" material="scoring_back_material"/>
+      <!-- Part scoring_wall_8 -->
+      <geom type="mesh" class="visual" pos="0.78 -0 0" quat="0 0 0 1" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="0.78 -0 0" quat="0 0 0 1" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part wall_3 -->
+      <geom type="mesh" class="visual" pos="0 -0 0" quat="0.707107 0 0 0.707107" mesh="wall" material="wall_material"/>
+      <geom type="mesh" class="collision" pos="0 -0 0" quat="0.707107 0 0 0.707107" mesh="wall" material="wall_material"/>
+      <!-- Part scoring_back_3 -->
+      <geom type="mesh" class="visual" pos="-0 0 0" quat="0.707107 0 0 -0.707107" mesh="scoring_back" material="scoring_back_material"/>
+      <geom type="mesh" class="collision" pos="-0 0 0" quat="0.707107 0 0 -0.707107" mesh="scoring_back" material="scoring_back_material"/>
+      <!-- Part scoring_back_4 -->
+      <geom type="mesh" class="visual" pos="-0 0 0" quat="0.707107 0 0 0.707107" mesh="scoring_back" material="scoring_back_material"/>
+      <geom type="mesh" class="collision" pos="-0 0 0" quat="0.707107 0 0 0.707107" mesh="scoring_back" material="scoring_back_material"/>
+      <!-- Part wall_4 -->
+      <geom type="mesh" class="visual" pos="0 0 0" quat="0 0 0 1" mesh="wall" material="wall_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0" quat="0 0 0 1" mesh="wall" material="wall_material"/>
+    </body>
+    <!-- Link compound_30mm_red -->
+    <body name="compound_30mm_red" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_red_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_red -->
+      <geom type="mesh" class="visual" pos="-0.317511 -0.619583 0.034" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+      <geom type="mesh" class="collision" pos="-0.317511 -0.619583 0.034" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+    </body>
+    <!-- Link compound_30mm_red_2 -->
+    <body name="compound_30mm_red_2" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_red_2_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_red_2 -->
+      <geom type="mesh" class="visual" pos="-0.139988 -0.622148 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+      <geom type="mesh" class="collision" pos="-0.139988 -0.622148 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+    </body>
+    <!-- Link compound_30mm_red_3 -->
+    <body name="compound_30mm_red_3" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_red_3_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_red_3 -->
+      <geom type="mesh" class="visual" pos="0.0376252 -0.622148 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+      <geom type="mesh" class="collision" pos="0.0376252 -0.622148 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+    </body>
+    <!-- Link compound_30mm_red_4 -->
+    <body name="compound_30mm_red_4" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_red_4_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_red_4 -->
+      <geom type="mesh" class="visual" pos="0.22708 -0.624121 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+      <geom type="mesh" class="collision" pos="0.22708 -0.624121 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+    </body>
+    <!-- Link compound_30mm_red_5 -->
+    <body name="compound_30mm_red_5" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_red_5_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_red_5 -->
+      <geom type="mesh" class="visual" pos="-0.187352 -0.785947 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+      <geom type="mesh" class="collision" pos="-0.187352 -0.785947 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+    </body>
+    <!-- Link compound_30mm_red_6 -->
+    <body name="compound_30mm_red_6" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_red_6_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_red_6 -->
+      <geom type="mesh" class="visual" pos="0.0889358 -0.762265 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+      <geom type="mesh" class="collision" pos="0.0889358 -0.762265 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+    </body>
+    <!-- Link compound_30mm_red_7 -->
+    <body name="compound_30mm_red_7" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_red_7_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_red_7 -->
+      <geom type="mesh" class="visual" pos="-0.0416218 -0.777759 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+      <geom type="mesh" class="collision" pos="-0.0416218 -0.777759 0.0418647" quat="1 0 0 0" mesh="compound_30mm_red" material="compound_30mm_red_material"/>
+    </body>
+    <!-- Link compound_30mm_green -->
+    <body name="compound_30mm_green" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_green_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_green -->
+      <geom type="mesh" class="visual" pos="0.68409 0.303313 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+      <geom type="mesh" class="collision" pos="0.68409 0.303313 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+    </body>
+    <!-- Link compound_30mm_green_2 -->
+    <body name="compound_30mm_green_2" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_green_2_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_green_2 -->
+      <geom type="mesh" class="visual" pos="0.592125 0.392678 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+      <geom type="mesh" class="collision" pos="0.592125 0.392678 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+    </body>
+    <!-- Link compound_30mm_green_3 -->
+    <body name="compound_30mm_green_3" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_green_3_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_green_3 -->
+      <geom type="mesh" class="visual" pos="0.508398 0.493151 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+      <geom type="mesh" class="collision" pos="0.508398 0.493151 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+    </body>
+    <!-- Link compound_30mm_green_4 -->
+    <body name="compound_30mm_green_4" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_green_4_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_green_4 -->
+      <geom type="mesh" class="visual" pos="0.393969 0.590834 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+      <geom type="mesh" class="collision" pos="0.393969 0.590834 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+    </body>
+    <!-- Link compound_30mm_green_5 -->
+    <body name="compound_30mm_green_5" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_green_5_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_green_5 -->
+      <geom type="mesh" class="visual" pos="0.54468 0.641071 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+      <geom type="mesh" class="collision" pos="0.54468 0.641071 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+    </body>
+    <!-- Link compound_30mm_green_6 -->
+    <body name="compound_30mm_green_6" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_green_6_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_green_6 -->
+      <geom type="mesh" class="visual" pos="0.661899 0.576879 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+      <geom type="mesh" class="collision" pos="0.661899 0.576879 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+    </body>
+    <!-- Link compound_30mm_green_7 -->
+    <body name="compound_30mm_green_7" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_green_7_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_green_7 -->
+      <geom type="mesh" class="visual" pos="0.779118 0.462451 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+      <geom type="mesh" class="collision" pos="0.779118 0.462451 0.0418647" quat="1 0 0 0" mesh="compound_30mm_green" material="compound_30mm_green_material"/>
+    </body>
+    <!-- Link compound_30mm_blue -->
+    <body name="compound_30mm_blue" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_blue_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_blue -->
+      <geom type="mesh" class="visual" pos="-0.744806 0.246864 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+      <geom type="mesh" class="collision" pos="-0.744806 0.246864 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+    </body>
+    <!-- Link compound_30mm_blue_2 -->
+    <body name="compound_30mm_blue_2" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_blue_2_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_blue_2 -->
+      <geom type="mesh" class="visual" pos="-0.644069 0.332514 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+      <geom type="mesh" class="collision" pos="-0.644069 0.332514 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+    </body>
+    <!-- Link compound_30mm_blue_3 -->
+    <body name="compound_30mm_blue_3" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_blue_3_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_blue_3 -->
+      <geom type="mesh" class="visual" pos="-0.559434 0.417149 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+      <geom type="mesh" class="collision" pos="-0.559434 0.417149 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+    </body>
+    <!-- Link compound_30mm_blue_4 -->
+    <body name="compound_30mm_blue_4" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_blue_4_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_blue_4 -->
+      <geom type="mesh" class="visual" pos="-0.454886 0.521697 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+      <geom type="mesh" class="collision" pos="-0.454886 0.521697 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+    </body>
+    <!-- Link compound_30mm_blue_5 -->
+    <body name="compound_30mm_blue_5" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_blue_5_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_blue_5 -->
+      <geom type="mesh" class="visual" pos="-0.564413 0.564844 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+      <geom type="mesh" class="collision" pos="-0.564413 0.564844 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+    </body>
+    <!-- Link compound_30mm_blue_6 -->
+    <body name="compound_30mm_blue_6" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_blue_6_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_blue_6 -->
+      <geom type="mesh" class="visual" pos="-0.700491 0.468593 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+      <geom type="mesh" class="collision" pos="-0.700491 0.468593 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+    </body>
+    <!-- Link compound_30mm_blue_7 -->
+    <body name="compound_30mm_blue_7" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b0a10065f42c7.94299184">
+      <freejoint name="compound_30mm_blue_7_freejoint"/>
+      <inertial pos="0 0 0" mass="1e-09" fullinertia="1e-09 1e-09 1e-09 0 0 0"/>
+      <!-- Part compound_30mm_blue_7 -->
+      <geom type="mesh" class="visual" pos="-0.781807 0.387278 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+      <geom type="mesh" class="collision" pos="-0.781807 0.387278 0.0418647" quat="1 0 0 0" mesh="compound_30mm_blue" material="compound_30mm_blue_material"/>
+    </body>
+  </worldbody>
+  <asset>
+    <mesh file="wheel_left_roller.stl"/>
+    <mesh file="compound_30mm_green.stl"/>
+    <mesh file="wheel_right_body.stl"/>
+    <mesh file="sweep_arm_right.stl"/>
+    <mesh file="wall.stl"/>
+    <mesh file="collector_2_ramp.stl"/>
+    <mesh file="collector_2_baseplate.stl"/>
+    <mesh file="25t_servo_horn.stl"/>
+    <mesh file="compound_30mm_red.stl"/>
+    <mesh file="collector_1_backing.stl"/>
+    <mesh file="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545.stl"/>
+    <mesh file="collector_mount_right.stl"/>
+    <mesh file="basket_backing.stl"/>
+    <mesh file="scoring_base.stl"/>
+    <mesh file="collector_2_backing.stl"/>
+    <mesh file="mr126.stl"/>
+    <mesh file="basket_platform.stl"/>
+    <mesh file="collector_mount_left.stl"/>
+    <mesh file="collector_1.stl"/>
+    <mesh file="wheel_motor_mount.stl"/>
+    <mesh file="collector_1_ramp.stl"/>
+    <mesh file="compound_30mm_blue.stl"/>
+    <mesh file="steel_dowel_m3x30.stl"/>
+    <mesh file="wheel_right_roller.stl"/>
+    <mesh file="sweep_arm_left.stl"/>
+    <mesh file="ms24.stl"/>
+    <mesh file="wheel_left_body.stl"/>
+    <mesh file="wheel_2b.stl"/>
+    <mesh file="corte_extrus_o5.stl"/>
+    <mesh file="scoring_wall.stl"/>
+    <mesh file="backplate.stl"/>
+    <mesh file="wheel_2a.stl"/>
+    <mesh file="chassis.stl"/>
+    <mesh file="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae.stl"/>
+    <mesh file="scoring_back.stl"/>
+    <mesh file="floor.stl"/>
+    <material name="ph_pan_head_screw_m4x0_70_x_10__0c0720875e9036230fa0b2dfedbe80ae_material" rgba="0.603922 0.647059 0.686275 1"/>
+    <material name="wheel_motor_mount_material" rgba="0.980392 0.713725 0.00392157 1"/>
+    <material name="collector_mount_left_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="collector_2_backing_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="ph_pan_head_screw_m3x0_50_x_10__f9471002c7d2be787504e53f034b0545_material" rgba="0.603922 0.647059 0.686275 1"/>
+    <material name="chassis_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="collector_2_ramp_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="mr126_material" rgba="0.647059 0.647059 0.647059 1"/>
+    <material name="collector_1_backing_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="collector_1_ramp_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="collector_mount_right_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="collector_2_baseplate_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="ms24_material" rgba="0.87451 0.447059 0.317647 1"/>
+    <material name="basket_backing_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="backplate_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="corte_extrus_o5_material" rgba="0.647059 0.619608 0.584314 1"/>
+    <material name="steel_dowel_m3x30_material" rgba="0.647059 0.647059 0.647059 1"/>
+    <material name="wheel_right_body_material" rgba="0.615686 0.811765 0.929412 1"/>
+    <material name="wheel_right_roller_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="wheel_left_body_material" rgba="0.615686 0.811765 0.929412 1"/>
+    <material name="wheel_left_roller_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="25t_servo_horn_material" rgba="0.968627 0.258824 0.258824 1"/>
+    <material name="sweep_arm_left_material" rgba="0.615686 0.811765 0.929412 1"/>
+    <material name="sweep_arm_right_material" rgba="0.615686 0.811765 0.929412 1"/>
+    <material name="collector_1_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="wheel_2b_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="wheel_2a_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="basket_platform_material" rgba="0.615686 0.811765 0.929412 1"/>
+    <material name="scoring_wall_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="wall_material" rgba="0.529412 0.568627 0.6 1"/>
+    <material name="scoring_base_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="scoring_back_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="floor_material" rgba="0.262745 0.282353 0.301961 1"/>
+    <material name="compound_30mm_red_material" rgba="0.866667 0.321569 0.156863 1"/>
+    <material name="compound_30mm_green_material" rgba="0.513725 0.737255 0.407843 1"/>
+    <material name="compound_30mm_blue_material" rgba="0.231373 0.380392 0.705882 1"/>
+  </asset>
+  <actuator>
+    <velocity class="onshape_to_robot_6b0a10065f42c7.94299184" name="wheel-fr" joint="wheel-fr" kv="8" forcerange="-3.0 3.0"/>
+    <velocity class="onshape_to_robot_6b0a10065f42c7.94299184" name="wheel-fl" joint="wheel-fl" kv="8" forcerange="-3.0 3.0"/>
+    <velocity class="onshape_to_robot_6b0a10065f42c7.94299184" name="wheel-br" joint="wheel-br" kv="8" forcerange="-3.0 3.0"/>
+    <velocity class="onshape_to_robot_6b0a10065f42c7.94299184" name="wheel-bl" joint="wheel-bl" kv="8" forcerange="-3.0 3.0"/>
+    <position class="onshape_to_robot_6b0a10065f42c7.94299184" name="arm-left" joint="arm-left" inheritrange="1"/>
+    <position class="onshape_to_robot_6b0a10065f42c7.94299184" name="arm-right" joint="arm-right" inheritrange="1"/>
+    <position class="onshape_to_robot_6b0a10065f42c7.94299184" name="collector-1" joint="collector-1" inheritrange="1"/>
+    <position class="onshape_to_robot_6b0a10065f42c7.94299184" name="collector-2" joint="collector-2" inheritrange="1"/>
+    <position class="onshape_to_robot_6b0a10065f42c7.94299184" name="basket" joint="basket" inheritrange="1"/>
+  </actuator>
+  <equality/>
+</mujoco>
