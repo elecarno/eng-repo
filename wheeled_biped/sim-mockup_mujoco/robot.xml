@@ -1,0 +1,101 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<!-- Onshape https://cad.onshape.com/documents/2a3724067a7ffde7127328c6/w/a25df7199d0ea53f09dc3943/e/dc35dd71f6f993963cd75f85 -->
+<mujoco model="onshape_to_robot_6b20557e1f4991.83192825">
+  <compiler angle="radian" meshdir="assets" autolimits="true"/>
+  <default>
+    <default class="onshape_to_robot_6b20557e1f4991.83192825">
+      <joint frictionloss="0.1" armature="0.005"/>
+      <position kp="50" dampratio="1"/>
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2"/>
+      </default>
+      <default class="collision">
+        <geom group="3"/>
+      </default>
+    </default>
+  </default>
+  <worldbody>
+    <!-- Link body -->
+    <body name="body" pos="0 0 0" quat="1 0 0 0" childclass="onshape_to_robot_6b20557e1f4991.83192825">
+      <freejoint name="body_freejoint"/>
+      <inertial pos="-0 -0 0.246506" mass="1.17729" fullinertia="0.00213536 0.0024833 0.00394997 0 0 0"/>
+      <!-- Part body -->
+      <geom type="mesh" class="visual" pos="0 0 0.242" quat="1 0 0 0" mesh="body" material="body_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.242" quat="1 0 0 0" mesh="body" material="body_material"/>
+      <!-- Link leg_1 -->
+      <body name="leg_1" pos="0.074 0 0.242" quat="0.5 -0.5 -0.5 0.5">
+        <!-- Joint from body to leg_1 -->
+        <joint axis="0 0 1" name="leg_upper_l" type="hinge" range="-1.570796326795 1.570796326795"/>
+        <inertial pos="-0 0.0345813 -0.00644089" mass="0.0275325" fullinertia="2.74764e-05 2.42252e-06 2.96073e-05 0 0 5.32337e-07"/>
+        <!-- Part leg_1 -->
+        <geom type="mesh" class="visual" pos="0 0 -0.004" quat="0.5 0.5 0.5 -0.5" mesh="leg_1" material="leg_1_material"/>
+        <geom type="mesh" class="collision" pos="0 0 -0.004" quat="0.5 0.5 0.5 -0.5" mesh="leg_1" material="leg_1_material"/>
+        <!-- Link leg_2 -->
+        <body name="leg_2" pos="0 0.096 -0.01" quat="1 0 0 0">
+          <!-- Joint from leg_1 to leg_2 -->
+          <joint axis="0 0 1" name="leg_lower_l" type="hinge" range="0.0 3.14159265359"/>
+          <inertial pos="0 0.0428089 -0.0048146" mass="0.0244012" fullinertia="2.75615e-05 1.64744e-06 2.90341e-05 0 0 1.93663e-07"/>
+          <!-- Part leg_2 -->
+          <geom type="mesh" class="visual" pos="0 0 -0.002" quat="0.5 0.5 0.5 -0.5" mesh="leg_2" material="leg_2_material"/>
+          <geom type="mesh" class="collision" pos="0 0 -0.002" quat="0.5 0.5 0.5 -0.5" mesh="leg_2" material="leg_2_material"/>
+          <!-- Link wheel -->
+          <body name="wheel" pos="-0 0.096 -0.008" quat="0.707107 0 0 -0.707107">
+            <!-- Joint from leg_2 to wheel -->
+            <joint axis="0 0 1" name="wheel_l" type="hinge"/>
+            <inertial pos="0 -0 -0.0111571" mass="0.121203" fullinertia="7.58973e-05 7.58973e-05 0.000146705 -6.38976e-06 -0 0"/>
+            <!-- Part wheel -->
+            <geom type="mesh" class="visual" pos="0 0 -0.004" quat="0.5 0.5 0.5 -0.5" mesh="wheel" material="wheel_material"/>
+            <geom type="mesh" class="collision" pos="0 0 -0.004" quat="0.5 0.5 0.5 -0.5" mesh="wheel" material="wheel_material"/>
+          </body>
+        </body>
+      </body>
+      <!-- Link leg_1_2 -->
+      <body name="leg_1_2" pos="-0.074 0 0.242" quat="0.5 -0.5 0.5 -0.5">
+        <!-- Joint from body to leg_1_2 -->
+        <joint axis="0 0 1" name="leg_upper_r" type="hinge" range="-1.570796326795 1.570796326795"/>
+        <inertial pos="-0 0.0345813 -0.00644089" mass="0.0275325" fullinertia="2.74764e-05 2.42252e-06 2.96073e-05 0 0 5.32337e-07"/>
+        <!-- Part leg_1_2 -->
+        <geom type="mesh" class="visual" pos="0 0 -0.004" quat="0.5 0.5 0.5 -0.5" mesh="leg_1" material="leg_1_material"/>
+        <geom type="mesh" class="collision" pos="0 0 -0.004" quat="0.5 0.5 0.5 -0.5" mesh="leg_1" material="leg_1_material"/>
+        <!-- Link leg_2_2 -->
+        <body name="leg_2_2" pos="0 0.096 -0.01" quat="1 0 0 0">
+          <!-- Joint from leg_1_2 to leg_2_2 -->
+          <joint axis="0 0 1" name="leg_lower_r" type="hinge" range="-3.14159265359 0.0"/>
+          <inertial pos="0 0.0428089 -0.0048146" mass="0.0244012" fullinertia="2.75615e-05 1.64744e-06 2.90341e-05 0 0 1.93663e-07"/>
+          <!-- Part leg_2_2 -->
+          <geom type="mesh" class="visual" pos="0 0 -0.002" quat="0.5 0.5 0.5 -0.5" mesh="leg_2" material="leg_2_material"/>
+          <geom type="mesh" class="collision" pos="0 0 -0.002" quat="0.5 0.5 0.5 -0.5" mesh="leg_2" material="leg_2_material"/>
+          <!-- Link wheel_2 -->
+          <body name="wheel_2" pos="0 0.096 -0.008" quat="0 0 0 1">
+            <!-- Joint from leg_2_2 to wheel_2 -->
+            <joint axis="0 0 1" name="wheel_r" type="hinge"/>
+            <inertial pos="0 -0 -0.0111571" mass="0.121203" fullinertia="7.58973e-05 7.58973e-05 0.000146705 -6.38976e-06 0 0"/>
+            <!-- Part wheel_2 -->
+            <geom type="mesh" class="visual" pos="0 0 -0.004" quat="0.5 0.5 0.5 -0.5" mesh="wheel" material="wheel_material"/>
+            <geom type="mesh" class="collision" pos="0 0 -0.004" quat="0.5 0.5 0.5 -0.5" mesh="wheel" material="wheel_material"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <asset>
+    <mesh file="body.stl"/>
+    <mesh file="leg_1.stl"/>
+    <mesh file="leg_2.stl"/>
+    <mesh file="wheel.stl"/>
+    <material name="body_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="leg_1_material" rgba="0.615686 0.811765 0.929412 1"/>
+    <material name="leg_2_material" rgba="0.615686 0.811765 0.929412 1"/>
+    <material name="wheel_material" rgba="0.980392 0.713725 0.00392157 1"/>
+  </asset>
+  <actuator>
+    <position class="onshape_to_robot_6b20557e1f4991.83192825" name="leg_upper_l" joint="leg_upper_l" inheritrange="1"/>
+    <position class="onshape_to_robot_6b20557e1f4991.83192825" name="leg_lower_l" joint="leg_lower_l" inheritrange="1"/>
+    <velocity class="onshape_to_robot_6b20557e1f4991.83192825" name="wheel_l" joint="wheel_l" kv="8" forcerange="-3.0 3.0"/>
+    <position class="onshape_to_robot_6b20557e1f4991.83192825" name="leg_upper_r" joint="leg_upper_r" inheritrange="1"/>
+    <position class="onshape_to_robot_6b20557e1f4991.83192825" name="leg_lower_r" joint="leg_lower_r" inheritrange="1"/>
+    <velocity class="onshape_to_robot_6b20557e1f4991.83192825" name="wheel_r" joint="wheel_r" kv="8" forcerange="-3.0 3.0"/>
+  </actuator>
+  <equality/>
+</mujoco>

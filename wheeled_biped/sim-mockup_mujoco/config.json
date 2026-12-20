@@ -1,0 +1,25 @@
+{
+  "url": "https://cad.onshape.com/documents/2a3724067a7ffde7127328c6/w/a25df7199d0ea53f09dc3943/e/dc35dd71f6f993963cd75f85",
+  "output_format": "mujoco",
+  "joint_properties": {
+    "wheel_l": {
+      "type": "velocity",
+      "actuated": true,
+      "kv": 8,
+      "forcerange": 3.0
+    },
+    "wheel_r": {
+      "type": "velocity",
+      "actuated": true,
+      "kv": 8,
+      "forcerange": 3.0
+    }
+  },
+  "geom_properties": {
+    "wheel_": {
+      "collision": {
+        "friction": "0.6 0.005 0.0001"
+      }
+    }
+  }
+}
