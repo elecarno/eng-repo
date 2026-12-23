@@ -1,0 +1,172 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<!-- Onshape https://cad.onshape.com/documents/2f35eb0b8f8e8705b3fea9a9/w/6a399f9b8eda13356ffb82f2/e/8ce14b7834d17c1300103ac8 -->
+<mujoco model="ub-c1">
+  <compiler angle="radian" meshdir="assets" autolimits="true"/>
+  <default>
+    <default class="ub-c1">
+      <joint frictionloss="0.1" armature="0.005"/>
+      <position kp="50" dampratio="1"/>
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2"/>
+      </default>
+      <default class="collision">
+        <geom group="3"/>
+      </default>
+    </default>
+  </default>
+  <worldbody>
+    <!-- Link ub_c1_body -->
+    <body name="ub_c1_body" pos="0 0 0" quat="1 0 0 0" childclass="ub-c1">
+      <freejoint name="ub_c1_body_freejoint"/>
+      <inertial pos="0 0.00446786 0.0600294" mass="0.7247" fullinertia="0.00328312 0.00407398 0.00536037 0 -0 9.55621e-05"/>
+      <!-- Part wall -->
+      <geom type="mesh" class="visual" pos="-0.078 0 0.015" quat="1 -0 -0 -0" mesh="wall" material="wall_material"/>
+      <geom type="mesh" class="collision" pos="-0.078 0 0.015" quat="1 -0 -0 -0" mesh="wall" material="wall_material"/>
+      <!-- Part wall_2 -->
+      <geom type="mesh" class="visual" pos="0 0 0.015" quat="1 -0 -0 -0" mesh="wall" material="wall_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.015" quat="1 -0 -0 -0" mesh="wall" material="wall_material"/>
+      <!-- Part wheel -->
+      <geom type="mesh" class="visual" pos="0 -0 0.075" quat="0 0 1 0" mesh="wheel" material="wheel_material"/>
+      <geom type="mesh" class="collision" pos="0 -0 0.075" quat="0 0 1 0" mesh="wheel" material="wheel_material"/>
+      <!-- Part ramp -->
+      <geom type="mesh" class="visual" pos="0 0 0.015" quat="1 0 -0 -0" mesh="ramp" material="ramp_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.015" quat="1 0 -0 -0" mesh="ramp" material="ramp_material"/>
+      <!-- Part wheel_2 -->
+      <geom type="mesh" class="visual" pos="0 0.132 0.015" quat="1 0 0 0" mesh="wheel" material="wheel_material"/>
+      <geom type="mesh" class="collision" pos="0 0.132 0.015" quat="1 0 0 0" mesh="wheel" material="wheel_material"/>
+      <!-- Part wheel_3 -->
+      <geom type="mesh" class="visual" pos="0 0.132 0.075" quat="0 0 1 0" mesh="wheel" material="wheel_material"/>
+      <geom type="mesh" class="collision" pos="0 0.132 0.075" quat="0 0 1 0" mesh="wheel" material="wheel_material"/>
+      <!-- Part chassis -->
+      <geom type="mesh" class="visual" pos="0 0 0.015" quat="1 0 0 0" mesh="chassis" material="chassis_material"/>
+      <geom type="mesh" class="collision" pos="0 0 0.015" quat="1 0 0 0" mesh="chassis" material="chassis_material"/>
+      <!-- Part wheel_4 -->
+      <geom type="mesh" class="visual" pos="-0 -0 0.015" quat="1 0 0 0" mesh="wheel" material="wheel_material"/>
+      <geom type="mesh" class="collision" pos="-0 -0 0.015" quat="1 0 0 0" mesh="wheel" material="wheel_material"/>
+      <!-- Link collector -->
+      <body name="collector" pos="0.035 -0.05 0.115" quat="0.5 0.5 0.5 0.5">
+        <!-- Joint from ub_c1_body to collector -->
+        <joint axis="0 0 1" name="collector" type="hinge"/>
+        <inertial pos="-0 -0 -0.035" mass="0.0641184" fullinertia="0.000218214 2.62782e-05 0.000192129 0 0 0"/>
+        <!-- Part collector -->
+        <geom type="mesh" class="visual" pos="0.05 -0.1 -0.035" quat="0.5 -0.5 -0.5 -0.5" mesh="collector" material="collector_material"/>
+        <geom type="mesh" class="collision" pos="0.05 -0.1 -0.035" quat="0.5 -0.5 -0.5 -0.5" mesh="collector" material="collector_material"/>
+      </body>
+    </body>
+    <!-- Link arena -->
+    <body name="arena" pos="0 0 0" quat="1 0 0 0" childclass="ub-c1">
+      <inertial pos="0 0 0.0596979" mass="110.095" fullinertia="112.099 112.099 223.697 -0 -0 -0"/>
+      <!-- Part scoring_wall -->
+      <geom type="mesh" class="visual" pos="-0.78 0 0.221" quat="0 1 0 0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="-0.78 0 0.221" quat="0 1 0 0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part scoring_back -->
+      <geom type="mesh" class="visual" pos="0 0 -0.007" quat="0.707107 0 0 -0.707107" mesh="scoring_back" material="scoring_back_material"/>
+      <geom type="mesh" class="collision" pos="0 0 -0.007" quat="0.707107 0 0 -0.707107" mesh="scoring_back" material="scoring_back_material"/>
+      <!-- Part scoring_wall_2 -->
+      <geom type="mesh" class="visual" pos="0 0.78 -0.007" quat="0.707107 0 0 -0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="0 0.78 -0.007" quat="0.707107 0 0 -0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part scoring_base -->
+      <geom type="mesh" class="visual" pos="0 0 -0.007" quat="1 0 0 0" mesh="scoring_base" material="scoring_base_material"/>
+      <geom type="mesh" class="collision" pos="0 0 -0.007" quat="1 0 0 0" mesh="scoring_base" material="scoring_base_material"/>
+      <!-- Part scoring_wall_3 -->
+      <geom type="mesh" class="visual" pos="-2.746 -0.78 0.221" quat="-0 -0.707107 -0.707107 -0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="-2.746 -0.78 0.221" quat="-0 -0.707107 -0.707107 -0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part scoring_base_2 -->
+      <geom type="mesh" class="visual" pos="0 0 -0.007" quat="0.707107 0 0 0.707107" mesh="scoring_base" material="scoring_base_material"/>
+      <geom type="mesh" class="collision" pos="0 0 -0.007" quat="0.707107 0 0 0.707107" mesh="scoring_base" material="scoring_base_material"/>
+      <!-- Part scoring_base_3 -->
+      <geom type="mesh" class="visual" pos="0 0 -0.007" quat="0.707107 0 0 -0.707107" mesh="scoring_base" material="scoring_base_material"/>
+      <geom type="mesh" class="collision" pos="0 0 -0.007" quat="0.707107 0 0 -0.707107" mesh="scoring_base" material="scoring_base_material"/>
+      <!-- Part wall_3 -->
+      <geom type="mesh" class="visual" pos="0 0 -0.007" quat="1 0 0 0" mesh="wall__2" material="wall__2_material"/>
+      <geom type="mesh" class="collision" pos="0 0 -0.007" quat="1 0 0 0" mesh="wall__2" material="wall__2_material"/>
+      <!-- Part scoring_back_2 -->
+      <geom type="mesh" class="visual" pos="0 0 -0.007" quat="0.707107 0 0 0.707107" mesh="scoring_back" material="scoring_back_material"/>
+      <geom type="mesh" class="collision" pos="0 0 -0.007" quat="0.707107 0 0 0.707107" mesh="scoring_back" material="scoring_back_material"/>
+      <!-- Part scoring_back_3 -->
+      <geom type="mesh" class="visual" pos="0 0 -0.007" quat="1 0 0 0" mesh="scoring_back" material="scoring_back_material"/>
+      <geom type="mesh" class="collision" pos="0 0 -0.007" quat="1 0 0 0" mesh="scoring_back" material="scoring_back_material"/>
+      <!-- Part scoring_back_4 -->
+      <geom type="mesh" class="visual" pos="-0 0 -0.007" quat="0 0 0 1" mesh="scoring_back" material="scoring_back_material"/>
+      <geom type="mesh" class="collision" pos="-0 0 -0.007" quat="0 0 0 1" mesh="scoring_back" material="scoring_back_material"/>
+      <!-- Part wall_4 -->
+      <geom type="mesh" class="visual" pos="0 0 -0.007" quat="0.707107 0 0 0.707107" mesh="wall__2" material="wall__2_material"/>
+      <geom type="mesh" class="collision" pos="0 0 -0.007" quat="0.707107 0 0 0.707107" mesh="wall__2" material="wall__2_material"/>
+      <!-- Part wall_5 -->
+      <geom type="mesh" class="visual" pos="0 0 -0.007" quat="0.707107 0 0 -0.707107" mesh="wall__2" material="wall__2_material"/>
+      <geom type="mesh" class="collision" pos="0 0 -0.007" quat="0.707107 0 0 -0.707107" mesh="wall__2" material="wall__2_material"/>
+      <!-- Part scoring_wall_4 -->
+      <geom type="mesh" class="visual" pos="-2.746 0.78 -0.007" quat="0.707107 0 0 -0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="-2.746 0.78 -0.007" quat="0.707107 0 0 -0.707107" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part scoring_base_4 -->
+      <geom type="mesh" class="visual" pos="-0 0 -0.007" quat="0 0 0 1" mesh="scoring_base" material="scoring_base_material"/>
+      <geom type="mesh" class="collision" pos="-0 0 -0.007" quat="0 0 0 1" mesh="scoring_base" material="scoring_base_material"/>
+      <!-- Part scoring_wall_5 -->
+      <geom type="mesh" class="visual" pos="0.78 0 -0.007" quat="0 0 0 1" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="0.78 0 -0.007" quat="0 0 0 1" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part scoring_wall_6 -->
+      <geom type="mesh" class="visual" pos="0 -0.78 0.221" quat="0 0.707107 0.707107 0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="0 -0.78 0.221" quat="0 0.707107 0.707107 0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part scoring_wall_7 -->
+      <geom type="mesh" class="visual" pos="-0.78 0 -0.007" quat="1 0 0 0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="-0.78 0 -0.007" quat="1 0 0 0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <!-- Part wall_6 -->
+      <geom type="mesh" class="visual" pos="0 0 -0.007" quat="0 0 0 1" mesh="wall__2" material="wall__2_material"/>
+      <geom type="mesh" class="collision" pos="0 0 -0.007" quat="0 0 0 1" mesh="wall__2" material="wall__2_material"/>
+      <!-- Part scoring_wall_8 -->
+      <geom type="mesh" class="visual" pos="0.78 0 0.221" quat="0 0 1 0" mesh="scoring_wall" material="scoring_wall_material"/>
+      <geom type="mesh" class="collision" pos="0.78 0 0.221" quat="0 0 1 0" mesh="scoring_wall" material="scoring_wall_material"/>
+    </body>
+    <!-- Link compound_30mm -->
+    <body name="compound_30mm" pos="0 0 0" quat="1 0 0 0" childclass="ub-c1">
+      <freejoint name="compound_30mm_freejoint"/>
+      <inertial pos="-7.3425e-08 -0.349 0.0531353" mass="0.1" fullinertia="6.75002e-06 6.75002e-06 6.75002e-06 0 0 -0"/>
+      <!-- Part compound_30mm -->
+      <geom type="mesh" class="visual" pos="0 -0.349 0.041" quat="1 0 0 0" mesh="compound_30mm" material="compound_30mm_material"/>
+      <geom type="mesh" class="collision" pos="0 -0.349 0.041" quat="1 0 0 0" mesh="compound_30mm" material="compound_30mm_material"/>
+    </body>
+    <!-- Link compound_30mm_2 -->
+    <body name="compound_30mm_2" pos="0 0 0" quat="1 0 0 0" childclass="ub-c1">
+      <freejoint name="compound_30mm_2_freejoint"/>
+      <inertial pos="0.359982 -0.350081 0.0561692" mass="0.1" fullinertia="6.75002e-06 6.75002e-06 6.75002e-06 0 0 -0"/>
+      <!-- Part compound_30mm_2 -->
+      <geom type="mesh" class="visual" pos="0.359982 -0.350081 0.0440338" quat="1 0 0 0" mesh="compound_30mm" material="compound_30mm_material"/>
+      <geom type="mesh" class="collision" pos="0.359982 -0.350081 0.0440338" quat="1 0 0 0" mesh="compound_30mm" material="compound_30mm_material"/>
+    </body>
+    <!-- Link compound_30mm_3 -->
+    <body name="compound_30mm_3" pos="0 0 0" quat="1 0 0 0" childclass="ub-c1">
+      <freejoint name="compound_30mm_3_freejoint"/>
+      <inertial pos="-0.312824 -0.354681 0.059203" mass="0.1" fullinertia="6.75002e-06 6.75002e-06 6.75002e-06 0 0 -0"/>
+      <!-- Part compound_30mm_3 -->
+      <geom type="mesh" class="visual" pos="-0.312823 -0.354681 0.0470676" quat="1 0 0 0" mesh="compound_30mm" material="compound_30mm_material"/>
+      <geom type="mesh" class="collision" pos="-0.312823 -0.354681 0.0470676" quat="1 0 0 0" mesh="compound_30mm" material="compound_30mm_material"/>
+    </body>
+  </worldbody>
+  <asset>
+    <mesh file="wall.stl"/>
+    <mesh file="wheel.stl"/>
+    <mesh file="ramp.stl"/>
+    <mesh file="chassis.stl"/>
+    <mesh file="collector.stl"/>
+    <mesh file="scoring_wall.stl"/>
+    <mesh file="scoring_back.stl"/>
+    <mesh file="scoring_base.stl"/>
+    <mesh file="wall__2.stl"/>
+    <mesh file="compound_30mm.stl"/>
+    <material name="wall_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="wheel_material" rgba="0.615686 0.811765 0.929412 1"/>
+    <material name="ramp_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="chassis_material" rgba="0.972549 0.529412 0.00392157 1"/>
+    <material name="collector_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="scoring_wall_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="scoring_back_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="scoring_base_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="wall__2_material" rgba="0.529412 0.568627 0.6 1"/>
+    <material name="compound_30mm_material" rgba="0.866667 0.321569 0.156863 1"/>
+  </asset>
+  <actuator>
+    <velocity class="ub-c1" name="collector" joint="collector" kv="8" forcerange="-3.0 3.0"/>
+  </actuator>
+  <equality/>
+</mujoco>

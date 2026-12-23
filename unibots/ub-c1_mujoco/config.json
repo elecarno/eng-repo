@@ -1,0 +1,13 @@
+{
+  "url": "https://cad.onshape.com/documents/2f35eb0b8f8e8705b3fea9a9/w/6a399f9b8eda13356ffb82f2/e/8ce14b7834d17c1300103ac8",
+  "robot_name": "ub-c1",
+  "output_format": "mujoco",
+  "joint_properties": {
+    "collector": {
+      "type": "velocity",
+      "actuated": true,
+      "kv": 8,
+      "forcerange": 3.0
+    }
+  }
+}
